@@ -1,0 +1,99 @@
+[submodule "pinned/happywan/HappyWan"]
+	path = pinned/happywan/HappyWan
+	url = https://github.com/AlibabaCloud-Official/HappyWan.git
+	branch = main
+
+[submodule "pinned/happywan/Wan2.2"]
+	path = pinned/happywan/Wan2.2
+	url = https://github.com/Wan-Video/Wan2.2.git
+	branch = main
+
+[submodule "pinned/happywan/WanGP"]
+	path = pinned/happywan/WanGP
+	url = https://github.com/deepbeepmeep/WanGP.git
+	branch = main
+
+[submodule "pinned/happywan/motionlock"]
+	path = pinned/happywan/motionlock
+	url = https://github.com/blackai-dev/motionlock.git
+	branch = main
+
+[submodule "pinned/happywan/fluidflow"]
+	path = pinned/happywan/fluidflow
+	url = https://github.com/slpstream/fluidflow.git
+	branch = main
+
+[submodule "pinned/happywan/glide"]
+	path = pinned/happywan/glide
+	url = https://github.com/aicreatoru/glide.git
+	branch = main
+
+[submodule "pinned/happywan/happywan-45s-prompt-skill"]
+	path = pinned/happywan/happywan-45s-prompt-skill
+	url = https://github.com/gnipbao/happywan-45s-prompt-skill.git
+	branch = main
+
+[submodule "pinned/vidiq/ViralMint"]
+	path = pinned/vidiq/ViralMint
+	url = https://github.com/openclaw-easy/ViralMint.git
+	branch = main
+
+[submodule "pinned/vidiq/Open-Tube-SEO"]
+	path = pinned/vidiq/Open-Tube-SEO
+	url = https://github.com/BizMapper/Open-Tube-SEO.git
+	branch = main
+
+[submodule "pinned/vidiq/youtube-niche-finder"]
+	path = pinned/vidiq/youtube-niche-finder
+	url = https://github.com/pandich93/youtube-niche-finder.git
+	branch = main
+
+[submodule "pinned/vidiq/open-vidiq"]
+	path = pinned/vidiq/open-vidiq
+	url = https://github.com/mrabr381/open-vidiq.git
+	branch = main
+
+[submodule "pinned/vidiq/vidiq-mcp"]
+	path = pinned/vidiq/vidiq-mcp
+	url = https://github.com/vid-io/vidiq-mcp.git
+	branch = main
+
+[submodule "pinned/higgsfield-flow/freefield"]
+	path = pinned/higgsfield-flow/freefield
+	url = https://github.com/neuregex/freefield.git
+	branch = main
+
+[submodule "pinned/higgsfield-flow/openjutsu"]
+	path = pinned/higgsfield-flow/openjutsu
+	url = https://github.com/D3voz/openjutsu.git
+	branch = main
+
+[submodule "pinned/higgsfield-flow/Orkas-VideoStudio"]
+	path = pinned/higgsfield-flow/Orkas-VideoStudio
+	url = https://github.com/Orkas-AI/Orkas-VideoStudio.git
+	branch = main
+
+[submodule "pinned/higgsfield-flow/BeatDesign"]
+	path = pinned/higgsfield-flow/BeatDesign
+	url = https://github.com/BeatAPI/BeatDesign.git
+	branch = main
+
+[submodule "pinned/higgsfield-flow/open-source-higgsfield"]
+	path = pinned/higgsfield-flow/open-source-higgsfield
+	url = https://github.com/jutsuhq/open-source-higgsfield.git
+	branch = main
+
+[submodule "pinned/higgsfield-flow/gflow-cli"]
+	path = pinned/higgsfield-flow/gflow-cli
+	url = https://github.com/ffroliva/gflow-cli.git
+	branch = develop
+
+[submodule "pinned/free-resources/LTX-2"]
+	path = pinned/free-resources/LTX-2
+	url = https://github.com/Lightricks/LTX-2.git
+	branch = main
+
+[submodule "pinned/free-resources/free-for-dev"]
+	path = pinned/free-resources/free-for-dev
+	url = https://github.com/ripienaar/free-for-dev.git
+	branch = master
