@@ -15,17 +15,19 @@ Paid AI video credits (Google Flow, Higgsfield) and YouTube SaaS subscriptions (
 
 ---
 
-## 🎬 Featured 9:16 Vertical Test Run — *Madam Snow (Scenes 2–4)*
+## 🎬 Featured 9:16 Vertical Director's Cut — *Madam Snow (Scenes 2–4)*
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TechBruv/open-ai-creator-vault/blob/main/test-run/run-test/colab_free_gpu_video_render.ipynb)
 
-Complete vertical **9:16 (`720×1280`)** end-to-end production test using **`deepbeepmeep/WanGP`** (`Wan 2.2` + `LTX-2.5` on free Google Colab T4 GPU) and **`AlibabaCloud-Official/HappyWan`** fallback:
+Complete vertical **9:16 (`720×1280`)** retention-edited production pack with a **4-second Cold Open Action Hook**, **3 locked Google Studio Voices (`Kore`, `Puck`, `Charon` via `gemini-3.8-flash-tts`)**, isolated **lip-sync WAV stems**, and a **\$0 Free Colab T4 `InfiniteTalk` + `Wan 2.2 MultiTalk` talking/gesturing video pipeline**:
 
-- **Model Evaluation:** [`test-run/model-recommendation.md`](test-run/model-recommendation.md)
-- **Shot List & Prompt Pack (14 shots, 29 lines):** [`test-run/shot-list.md`](test-run/shot-list.md) · [`test-run/storyboard-and-prompts.json`](test-run/storyboard-and-prompts.json)
+- **9:16 Director's Cut MP4 (Hook-First + Locked Google Voices):** [`test-run/run-test/madam_snow_9x16_directors_cut.mp4`](test-run/run-test/madam_snow_9x16_directors_cut.mp4)
+- **Locked Google TTS Lip-Sync Stems (10 Talking Shot Groups):** [`test-run/run-test/voice_stems/`](test-run/run-test/voice_stems/)
+- **Shot List & Gesture/Lip-Sync Prompt Pack (15 shots, 30 lines):** [`test-run/shot-list.md`](test-run/shot-list.md) · [`test-run/storyboard-and-prompts.json`](test-run/storyboard-and-prompts.json)
 - **9:16 Vertical Keyframes (8 stills):** [`test-run/run-test/frames/`](test-run/run-test/frames/)
-- **Playable 9:16 Proof-of-Concept Animatic MP4:** [`test-run/run-test/madam_snow_test_run.mp4`](test-run/run-test/madam_snow_test_run.mp4)
-- **1-Click Free Colab GPU Renderer:** [`test-run/run-test/colab_free_gpu_video_render.ipynb`](test-run/run-test/colab_free_gpu_video_render.ipynb)
+- **Google Gemini TTS + Omni 1.2 Flash Pipeline Script:** [`test-run/run-test/google_api_studio_pipeline.py`](test-run/run-test/google_api_studio_pipeline.py)
+- **1-Click Free Colab GPU Renderer (`InfiniteTalk` / `Wan 2.2 MultiTalk`):** [`test-run/run-test/colab_free_gpu_video_render.ipynb`](test-run/run-test/colab_free_gpu_video_render.ipynb)
+- **Model Evaluation:** [`test-run/model-recommendation.md`](test-run/model-recommendation.md)
 
 ---
 

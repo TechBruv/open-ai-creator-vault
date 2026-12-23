@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "output_mp4": "/home/antigravity/open-ai-creator-vault/test-run/run-test/madam_snow_9x16_directors_cut.mp4",
+  "size_mb": 27.48,
+  "duration_sec": 154.17,
+  "resolution": "720x1280",
+  "fps": "24/1",
+  "tts_models_used": [
+    "gemini-3.8-flash-tts",
+    "gemini-3.8-flash-lite-tts"
+  ],
+  "locked_google_voices": {
+    "Voice_1_Female_Lead": "Kore",
+    "Voice_2_Amii": "Puck",
+    "Voice_3_Male_Ensemble": "Charon"
+  },
+  "dialogue_lines_recorded": 30,
+  "lipsync_stem_groups": 10,
+  "omni_1_2_flash_status": "Free Tier limit is 0 requests/day (upgrade AI Studio key to Paid Tier for direct Omni moving clips, OR use $0 InfiniteTalk/MultiTalk Colab notebook with exported Google TTS stems)",
+  "audio_mean_db": -19.4,
+  "audio_max_db": -1.5
+}

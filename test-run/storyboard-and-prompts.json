@@ -4,8 +4,8 @@
   "aspect_ratio": "9:16",
   "target_resolution": "720x1280",
   "fps": 24,
-  "total_shots": 14,
-  "total_duration_sec": 124,
+  "total_shots": 15,
+  "total_duration_sec": 128,
   "prompt_engineering_references": [
     "Wan-Video/Wan2.2",
     "deepbeepmeep/WanGP",
@@ -105,6 +105,30 @@
   },
   "shots": [
     {
+      "shot_id": "S00-HOOK",
+      "scene": "COLD OPEN HOOK — ACTION TEASE (3 YEARS EARLIER)",
+      "timeline": "flashback",
+      "duration_sec": 4,
+      "location": "INT. OLD DAMILARE FAMILY HOME — KITCHEN — MORNING (COLD OPEN)",
+      "camera_movement": "Fast energetic handheld tracking shot following 9-year-old Amii darting across the kitchen, slipping playfully by the wooden counter as a dramatic puff of white baking flour erupts into golden sunbeams, whip-pan into flash-white cut",
+      "lighting_palette": "Warm golden morning sunbeams catching explosive airborne white flour particles, kinetic lens motion",
+      "action_and_gestures": "9-year-old Amii runs excitedly around the kitchen holding a mixing bowl, stumbles playfully against the stool, knocking over a bag of flour and wooden spoons that scatter across the wooden table in a swirling cloud of white dust while he laughs and Tosin reaches out laughing to catch him.",
+      "keyframe_prompt": "Cinematic vertical 9:16 dynamic action still inside a sunlit modest family kitchen; a joyful 9-year-old boy with curly hair and a striped t-shirt mid-stride laughing as he stumbles playfully beside a wooden counter, knocking a mixing bowl and flour bag so a dramatic sunlit cloud of white flour bursts into the air and scatters utensils while his mother reaches out laughing; warm golden morning sunbeams, kinetic 35mm handheld cinema feel, no text, no watermarks.",
+      "wan22_prompt": "Dynamic vertical 9:16 handheld action shot in a sunlit family kitchen: a joyful 9-year-old boy with curly hair runs energetically past the wooden counter, slips playfully, and bumps a mixing bowl and bag of flour, sending a dramatic cloud of white flour and wooden spoons scattering into the golden morning sunbeams while his mother lunges forward laughing to steady him. High energy, realistic physics, flour dust swirling in warm backlight, crisp 35mm cinema motion, no text.",
+      "ltx2_prompt": "Fast energetic 9:16 handheld shot inside a sunlit family kitchen: a laughing 9-year-old boy darts around the table, trips playfully, and scatters a mixing bowl, spoons, and an explosive puff of white flour across the counter as his mother laughs and catches him. Audio: joyful child laughter, clattering wooden bowl and spoons, playful gasp, ending on a sudden deep cinematic bass drop transitioning to silence.",
+      "omni_1_2_prompt": "Use this image as the starting frame. Continuous 4-second high-energy vertical 9:16 handheld action shot: the 9-year-old boy darts excitedly beside the wooden kitchen counter, stumbles playfully, and accidentally knocks a bowl and bag of flour so a bright cloud of white baking flour puffs into the golden sunbeams and utensils scatter as he bursts out laughing and his mother reaches out smiling to steady him. Warm morning sunlight, cinematic motion blur, realistic physics. Sound: bright child laughter, clattering bowl, dramatic low orchestral sting at 3.5 seconds.",
+      "infinitetalk_mode": "i2v_action_only",
+      "dialogue": [
+        {
+          "speaker": "AMII",
+          "line": "Whoa—! Watch out, Ma!",
+          "style_key": "AMII_hook"
+        }
+      ],
+      "audio_cue": "Playful child exclamation + wooden bowl clatter + sudden deep cinematic bass sting at 3.8s -> flash cut to present",
+      "transition": "HARD FLASH CUT TO PRESENT (SUPER: THREE YEARS LATER...)"
+    },
+    {
       "shot_id": "S02-01",
       "scene": "SCENE 2 — A DIFFERENT WORLD",
       "timeline": "present",
@@ -117,7 +141,10 @@
       "ltx2_prompt": "At 6:35 PM twilight, a wide aerial cinema camera glides smoothly over Elara Heights, an opulent contemporary Nigerian residential district of sleek modern mansions, private landscaped roads, and illuminated gardens, descending steadily toward the grand Damilare residence with its monumental glass-and-stone architecture, glowing turquoise swimming pool, private garage, uniformed security personnel by the gate, and parked black luxury SUVs. Gentle evening breeze stirs the palm fronds as soft warm facade lights reflect across polished stone. Audio: A slow, melancholic orchestral composition begins with gentle sustained strings and deep, deliberate piano notes layered over distant twilight city hum and faint evening breeze; no dialogue.",
       "dialogue": [],
       "audio_cue": "Slow orchestral composition begins: gentle strings, deep piano notes, and distant evening city ambience.",
-      "transition": "CUT TO"
+      "transition": "CUT TO",
+      "infinitetalk_mode": "i2v_action_only",
+      "action_and_gestures": "Wide sweeping vertical drone glide descending smoothly across Elara Heights mansions, glistening infinity pool, uniformed guards shifting posture at the gate, and black luxury SUVs lined along the forecourt.",
+      "omni_1_2_prompt": "Use this image as the starting frame. Single unbroken 8-second vertical 9:16 cinematic aerial drone shot descending smoothly over Elara Heights luxury mansions toward the grand Damilare residence, sweeping past palm trees swaying in the 6:35 PM breeze, shimmering swimming pool water, uniformed guards standing watch at the gate, and gleaming black luxury SUVs parked outside. Audio: slow melancholic orchestral strings and deep piano notes with distant twilight city ambience. No dialogue."
     },
     {
       "shot_id": "S02-02",
@@ -132,7 +159,10 @@
       "ltx2_prompt": "Inside the soaring marble main hall of a contemporary Nigerian luxury mansion at evening, a large crystal chandelier illuminates polished veined marble floors, gallery paintings, and a sweeping staircase while a poised housekeeper in charcoal uniform walks silently past carrying a silver tray and a second staff member arranges white orchids near the entrance. The camera glides smoothly forward across the spotless, hushed hall and settles into an intimate close-up on a slightly older framed family photograph on a marble console showing Tosin, Gorge, and a young Amii laughing together outdoors. Audio: Soft echoing footsteps on marble and a delicate distant clink of silverware as the slow orchestral strings gradually soften into a quiet, wistful solo piano melody; no dialogue.",
       "dialogue": [],
       "audio_cue": "Hushed marble footsteps, soft tray ambience; orchestral score gently softens into tender solo piano on the family photo.",
-      "transition": "MATCH DISSOLVE TO FLASHBACK (THREE YEARS EARLIER)"
+      "transition": "MATCH DISSOLVE TO FLASHBACK (THREE YEARS EARLIER)",
+      "infinitetalk_mode": "i2v_action_only",
+      "action_and_gestures": "Housekeeper walks gracefully across the polished marble floor carrying a silver tray while a second staff member adjusts white orchids; camera glides smoothly down to linger on the old framed family photo on the console table.",
+      "omni_1_2_prompt": "Use this image as the starting frame. Single unbroken 7-second vertical 9:16 cinema dolly shot inside the marble chandelier foyer: the uniformed housekeeper walks smoothly across the polished floor holding a silver tray while the employee adjusts tall white orchids in the background; the camera smoothly descends and pushes in toward the brushed-brass framed family photograph in the foreground. Audio: quiet footsteps on marble, gentle orchestral strings softening to a single tender piano note. No dialogue."
     },
     {
       "shot_id": "S02-03",
@@ -148,19 +178,25 @@
       "dialogue": [
         {
           "speaker": "TOSIN",
-          "line": "Look at you. What have you done to yourself?"
+          "line": "Look at you. What have you done to yourself?",
+          "style_key": "TOSIN_flashback"
         },
         {
           "speaker": "AMII",
-          "line": "I was helping!"
+          "line": "I was helping!",
+          "style_key": "AMII_flashback"
         },
         {
           "speaker": "TOSIN",
-          "line": "Helping me or making more work for me?"
+          "line": "Helping me or making more work for me?",
+          "style_key": "TOSIN_flashback"
         }
       ],
       "audio_cue": "Warm morning birdsong outside, soft cloth rustle, light acoustic piano memory motif, genuine joyful laughter.",
-      "transition": "CONTINUOUS CUT"
+      "transition": "CONTINUOUS CUT",
+      "infinitetalk_mode": "infinitetalk_multi",
+      "action_and_gestures": "Tosin laughs warmly, leaning in and gesturing affectionately as she dabs flour off 9-year-old Amii's cheek with a folded kitchen towel; Amii grins wide, raising both flour-dusted hands defensively as he speaks with lively head tilts and shoulder shrugs.",
+      "omni_1_2_prompt": "Use this image as the starting frame. Single unbroken 10-second vertical 9:16 sunlit flashback shot: the laughing mother leans closer and wipes white flour off her smiling 9-year-old son's cheek with a towel, speaking teasingly with warm expressive facial gestures while the boy grins, waves his flour-dusted hands defensively, and laughs back. Floating flour dust glows in warm morning sunlight. Natural head motion, animated hand gestures, accurate lip movement."
     },
     {
       "shot_id": "S02-04",
@@ -176,19 +212,25 @@
       "dialogue": [
         {
           "speaker": "GORGE",
-          "line": "I think we have a little chef in the family."
+          "line": "I think we have a little chef in the family.",
+          "style_key": "GORGE"
         },
         {
           "speaker": "AMII",
-          "line": "Dad, look!"
+          "line": "Dad, look!",
+          "style_key": "AMII_flashback"
         },
         {
           "speaker": "GORGE",
-          "line": "Very professional."
+          "line": "Very professional.",
+          "style_key": "GORGE"
         }
       ],
       "audio_cue": "Warm overlapping family laughter, subtle morning ambience, gentle nostalgic strings fading cleanly into the present.",
-      "transition": "CUT BACK TO PRESENT"
+      "transition": "CUT BACK TO PRESENT",
+      "infinitetalk_mode": "infinitetalk_multi",
+      "action_and_gestures": "Gorge strides warmly into the kitchen doorway with an amused smile, gesturing proudly toward Amii; Amii twists eagerly toward his father pointing at his own flour-covered cheek with both hands; Tosin chuckles beside him and all three share warm laughter.",
+      "omni_1_2_prompt": "Use this image as the starting frame. Single unbroken 9-second vertical 9:16 warm sunlit flashback: the father steps forward from the doorway smiling and gesturing warmly toward the boy; the 9-year-old boy turns eagerly toward his father pointing playfully at the flour on his own cheek while the mother laughs beside them and all three break into natural family laughter. Lively gestures, natural eye contact, warm golden film lighting."
     },
     {
       "shot_id": "S02-05",
@@ -204,23 +246,30 @@
       "dialogue": [
         {
           "speaker": "HOUSEKEEPER",
-          "line": "Good evening, young master."
+          "line": "Good evening, young master.",
+          "style_key": "HOUSEKEEPER"
         },
         {
           "speaker": "AMII",
-          "line": "Good evening."
+          "line": "Good evening.",
+          "style_key": "AMII_present"
         },
         {
           "speaker": "AMII",
-          "line": "Has Ma returned?"
+          "line": "Has Ma returned?",
+          "style_key": "AMII_present"
         },
         {
           "speaker": "HOUSEKEEPER",
-          "line": "Madam Snow is upstairs, sir."
+          "line": "Madam Snow is upstairs, sir.",
+          "style_key": "HOUSEKEEPER"
         }
       ],
       "audio_cue": "Heavy front door closes softly; slow orchestral music gradually returns; measured formal voices echoing faintly in the large marble hall.",
-      "transition": "CONTINUOUS CUT"
+      "transition": "CONTINUOUS CUT",
+      "infinitetalk_mode": "infinitetalk_multi",
+      "action_and_gestures": "12-year-old Amii walks briskly into the foyer adjusting the strap of his school backpack over his shoulder; the Housekeeper bows her head respectfully and speaks; Amii pauses, looks up toward the sweeping staircase with a subtle questioning tilt of his head as they converse.",
+      "omni_1_2_prompt": "Use this image as the starting frame. Single unbroken 10-second vertical 9:16 prestige drama shot: the 12-year-old boy walks steadily across the marble hall adjusting his school bag strap; the housekeeper inclines her head politely and speaks to him; the boy stops, responds politely, and glances up toward the grand marble staircase as she replies. Natural subtle posture, realistic walking motion, expressive eyes and lip sync."
     },
     {
       "shot_id": "S02-06",
@@ -235,7 +284,10 @@
       "ltx2_prompt": "In the quiet evening foyer, a slow lateral dolly tracks twelve-year-old Amii carrying his school bag over one shoulder as he nods quietly and walks toward the sweeping marble staircase. Passing the side table, he pauses for a beat, looks down at the older framed family photograph, lets a small tender smile touch his lips, and then turns to continue up the stairs. Audio: Gentle footsteps pausing on polished marble and resuming softly up the steps, underscored by a wistful, lingering cello and solo piano passage; no dialogue.",
       "dialogue": [],
       "audio_cue": "Soft footsteps pause by the table then ascend the stairs; poignant cello and soft piano chord bridge into Scene 3.",
-      "transition": "CUT TO"
+      "transition": "CUT TO",
+      "infinitetalk_mode": "i2v_action_only",
+      "action_and_gestures": "Amii walks toward the curved staircase, slows down beside the framed family photograph, pauses to gaze down at it with a quiet bittersweet smile, then turns and begins climbing the marble stairs.",
+      "omni_1_2_prompt": "Use this image as the starting frame. Single unbroken 6-second vertical 9:16 emotional shot: the 12-year-old boy walks past the dark marble console table, pauses beside the framed family photograph, gazes softly down at it as a gentle bittersweet smile touches his lips, then turns and walks up the marble staircase. Audio: quiet footsteps and warm returning orchestral strings. No dialogue."
     },
     {
       "shot_id": "S03-01",
@@ -251,27 +303,35 @@
       "dialogue": [
         {
           "speaker": "ASSISTANT",
-          "line": "Madam, your car is ready."
+          "line": "Madam, your car is ready.",
+          "style_key": "ASSISTANT"
         },
         {
           "speaker": "TOSIN",
-          "line": "And the documents?"
+          "line": "And the documents?",
+          "style_key": "TOSIN_present"
         },
         {
           "speaker": "ASSISTANT",
-          "line": "Already sent to the office."
+          "line": "Already sent to the office.",
+          "style_key": "ASSISTANT"
         },
         {
           "speaker": "TOSIN",
-          "line": "Good. Make sure the directors have the revised figures before the meeting."
+          "line": "Good. Make sure the directors have the revised figures before the meeting.",
+          "style_key": "TOSIN_present"
         },
         {
           "speaker": "ASSISTANT",
-          "line": "Yes, Madam."
+          "line": "Yes, Madam.",
+          "style_key": "ASSISTANT"
         }
       ],
       "audio_cue": "Quiet dressing-room ambience, soft fabric brush, faint smartphone tap, crisp controlled voices over minimalist tense strings.",
-      "transition": "CONTINUOUS CUT"
+      "transition": "CONTINUOUS CUT",
+      "infinitetalk_mode": "infinitetalk_multi",
+      "action_and_gestures": "Tosin stands regal before the illuminated mirror scrolling her phone with composed precision while her Assistant delicately adjusts her black satin lapel and steps back attentively as they exchange crisp business dialogue; Tosin lifts her chin, gesturing subtly with one hand as she gives instructions.",
+      "omni_1_2_prompt": "Use this image as the starting frame. Single unbroken 12-second vertical 9:16 luxury drama shot: the executive woman checks her smartphone calmly while her assistant adjusts the shoulder of her black evening gown and steps back respectfully; they speak briskly back and forth as the executive gives crisp instructions with poised micro-gestures and composed authority. Cool architectural vanity lighting, natural hand and head motion, crisp lip-sync."
     },
     {
       "shot_id": "S03-02",
@@ -286,7 +346,10 @@
       "ltx2_prompt": "As the assistant steps quietly back out of frame, an intimate slow push-in holds on Tosin alone before her illuminated dressing mirror in her black evening gown. For a fleeting second, her cool executive armor softens; noticing a small framed photograph beside the mirror showing her holding a young Amii, she reaches down and lifts it gently in both hands. Audio: Soft retreating footsteps fade into near silence, followed by the delicate brush of fingertips on a silver frame and a single fragile, resonant piano note hanging in the air; no dialogue.",
       "dialogue": [],
       "audio_cue": "Retreating footsteps fade to silence; delicate silver frame lift; single fragile solo piano note initiates memory.",
-      "transition": "SOFT DISSOLVE TO FLASHBACK (FOUR YEARS EARLIER)"
+      "transition": "SOFT DISSOLVE TO FLASHBACK (FOUR YEARS EARLIER)",
+      "infinitetalk_mode": "i2v_action_only",
+      "action_and_gestures": "Left alone after the assistant steps back, Tosin's cold executive expression softens as her eyes drop to the small framed photograph beside the jewelry box; she slowly reaches down and picks up the frame with gentle fingers.",
+      "omni_1_2_prompt": "Use this image as the starting frame. Single unbroken 6-second vertical 9:16 intimate character shot: standing alone before the mirror, the woman's poised gaze softens as she notices the small framed photograph of her and her young son beside the jewelry box; she slowly reaches down, picks up the frame tenderly, and studies it in quiet stillness. Audio: soft subdued piano chord. No dialogue."
     },
     {
       "shot_id": "S03-03",
@@ -302,23 +365,30 @@
       "dialogue": [
         {
           "speaker": "AMII",
-          "line": "Ma, are you going somewhere?"
+          "line": "Ma, are you going somewhere?",
+          "style_key": "AMII_sofa"
         },
         {
           "speaker": "TOSIN",
-          "line": "Not yet, sweetheart."
+          "line": "Not yet, sweetheart.",
+          "style_key": "TOSIN_flashback"
         },
         {
           "speaker": "AMII",
-          "line": "Stay with me."
+          "line": "Stay with me.",
+          "style_key": "AMII_sofa"
         },
         {
           "speaker": "TOSIN",
-          "line": "I’m right here."
+          "line": "I’m right here.",
+          "style_key": "TOSIN_flashback"
         }
       ],
       "audio_cue": "Warm afternoon quiet, soft breeze through curtains, intimate hushed voices, tender solo piano and warm sustained strings.",
-      "transition": "CUT BACK TO PRESENT"
+      "transition": "CUT BACK TO PRESENT",
+      "infinitetalk_mode": "infinitetalk_multi",
+      "action_and_gestures": "On the warm sunlit sofa, Tosin gently threads her fingers through young Amii's curls while gazing down tenderly; young Amii looks up softly from her lap as he whispers, then gently closes his eyes with a peaceful sigh as she smiles down affectionately.",
+      "omni_1_2_prompt": "Use this image as the starting frame. Single unbroken 10-second vertical 9:16 tender golden-afternoon flashback: seated on the cozy sofa, the mother gently strokes her 8-year-old son's curly hair with slow affectionate fingers; the boy looks up softly from her lap as they whisper gently to each other, then peacefully closes his eyes while she smiles warmly down at him. Sunbeams drift through sheer curtains, tender realistic motion and lip-sync."
     },
     {
       "shot_id": "S03-04",
@@ -334,23 +404,30 @@
       "dialogue": [
         {
           "speaker": "TOSIN",
-          "line": "Yes?"
+          "line": "Yes?",
+          "style_key": "TOSIN_present"
         },
         {
           "speaker": "VOICE ON PHONE",
-          "line": "Madam Snow, they’re waiting for you."
+          "line": "Madam Snow, they’re waiting for you.",
+          "style_key": "VOICE ON PHONE"
         },
         {
           "speaker": "TOSIN",
-          "line": "I’ll be there shortly."
+          "line": "I’ll be there shortly.",
+          "style_key": "TOSIN_present"
         },
         {
           "speaker": "TOSIN",
-          "line": "Let’s go."
+          "line": "Let’s go.",
+          "style_key": "TOSIN_present"
         }
       ],
       "audio_cue": "Soft photo set down, crisp smartphone ring/vibration, filtered phone voice, handbag clasp click, deeper orchestral strings swelling into Scene 4.",
-      "transition": "CUT TO"
+      "transition": "CUT TO",
+      "infinitetalk_mode": "infinitetalk_single",
+      "action_and_gestures": "Back in the dressing room, Tosin sets the photograph gently down as her phone vibrates; her face instantly hardens back into Madam Snow; she raises the phone to her ear, speaks crisply, hangs up, gathers her handbag with decisive energy, and turns toward the door.",
+      "omni_1_2_prompt": "Use this image as the starting frame. Single unbroken 8-second vertical 9:16 dramatic transition shot: the executive woman sets the photograph gently back onto the marble console as her smartphone lights up; her expression shifts immediately from warmth to cool resolve as she answers the call, speaks two crisp lines, ends the call, picks up her handbag decisively, and strides toward the exit. Sharp posture shift, crisp lip-sync."
     },
     {
       "shot_id": "S04-01",
@@ -365,7 +442,10 @@
       "ltx2_prompt": "At night, a majestic camera begins at the illuminated entrance plaza of a soaring glass corporate tower bearing a large metallic sign reading 'NEXUS GLOBAL HOLDINGS', where black luxury sedans arrive, formally dressed executives and guests stream inside, and photographers' flashes sparkle, before rising slowly and grandly along the reflective glass skyscraper against the glowing city skyline. Audio: The orchestral score grows deeper and more commanding with resonant low cellos, subtle brass swells, and measured pulse layered over sleek luxury car doors closing, muffled red-carpet murmur, and crisp camera shutter flashes; no dialogue.",
       "dialogue": [],
       "audio_cue": "Orchestral music grows deeper and grander; luxury car doors, distant metropolitan night hum, muffled arrival murmur, rapid camera shutter flashes.",
-      "transition": "CUT TO"
+      "transition": "CUT TO",
+      "infinitetalk_mode": "i2v_action_only",
+      "action_and_gestures": "Luxury sedans glide up to the glowing corporate plaza as executives and gala guests walk through the revolving doors beneath flashing press cameras while the camera tilts majestically upward along the towering glass facade of Nexus Global Holdings.",
+      "omni_1_2_prompt": "Use this image as the starting frame. Single unbroken 8-second vertical 9:16 architectural night shot: black luxury sedans pull along the entrance plaza as sharply dressed guests stream into the glowing lobby beneath rapid white camera flashes from photographers; the camera rises smoothly along the gleaming glass corporate tower bearing the metallic NEXUS GLOBAL HOLDINGS sign. Audio: deep swelling orchestral cellos, camera shutters, night city buzz. No dialogue."
     },
     {
       "shot_id": "S04-02",
@@ -381,11 +461,15 @@
       "dialogue": [
         {
           "speaker": "PRESENTER",
-          "line": "Ladies and gentlemen, please welcome the founder and chief executive of Nexus Global Holdings, Madam Tosin Damilare."
+          "line": "Ladies and gentlemen, please welcome the founder and chief executive of Nexus Global Holdings, Madam Tosin Damilare.",
+          "style_key": "PRESENTER"
         }
       ],
       "audio_cue": "Formal gala chatter hushes; resonant PA announcement with subtle hall reverb; thunderous warm applause as orchestral strings crest then dip.",
-      "transition": "CONTINUOUS CUT"
+      "transition": "CONTINUOUS CUT",
+      "infinitetalk_mode": "infinitetalk_single",
+      "action_and_gestures": "Applause erupts across the candlelit gala tables as guests turn and clap; Madam Tosin Damilare strides confidently up to the illuminated glass podium, adjusts her stance with regal composure, and surveys the entire grand hall as stage spotlights frame her.",
+      "omni_1_2_prompt": "Use this image as the starting frame. Single unbroken 9-second vertical 9:16 gala stage shot: under warm gold spotlights and massive NEXUS GLOBAL HOLDINGS screens, Madam Tosin Damilare steps poised behind the glass podium microphone as the seated gala audience applauds enthusiastically, nodding slightly with serene executive confidence as she takes command of the room. Audio: resonant PA announcement and warm rising gala applause."
     },
     {
       "shot_id": "S04-03",
@@ -401,19 +485,25 @@
       "dialogue": [
         {
           "speaker": "TOSIN",
-          "line": "Thank you."
+          "line": "Thank you.",
+          "style_key": "TOSIN_stage"
         },
         {
           "speaker": "TOSIN",
-          "line": "When I first started building this company, I knew what I wanted. I wanted something that would outlive me. Something that would create opportunities, influence industries and become a name people could recognise across borders."
+          "line": "When I first started building this company, I knew what I wanted. I wanted something that would outlive me. Something that would create opportunities, influence industries and become a name people could recognise across borders.",
+          "style_key": "TOSIN_stage"
         },
         {
           "speaker": "TOSIN",
-          "line": "Today, we are not simply expanding a business. We are building a future."
+          "line": "Today, we are not simply expanding a business. We are building a future.",
+          "style_key": "TOSIN_stage"
         }
       ],
       "audio_cue": "Resonant amplified voice with subtle grand-hall acoustics; attentive silence during deliberate pause; surging applause and deep orchestral strings swelling beneath.",
-      "transition": "CUT TO"
+      "transition": "CUT TO",
+      "infinitetalk_mode": "infinitetalk_single",
+      "action_and_gestures": "Commanding the stage behind the glass podium, Madam Tosin sweeps her gaze across the hall, lifting one open hand in a measured authoritative gesture as she delivers her keynote speech, pausing deliberately before her defining final line as applause swells.",
+      "omni_1_2_prompt": "Use this image as the starting frame. Single unbroken 15-second vertical 9:16 keynote speech shot: Madam Tosin Damilare speaks directly into the podium microphone with calm unshakable charisma, sweeping her gaze across the audience, gesturing smoothly and deliberately with her hands to emphasize building an international legacy, pausing for dramatic weight before delivering her closing line as applause rises. Expressive facial animation, authoritative hand gestures, accurate lip-sync."
     },
     {
       "shot_id": "S04-04",
@@ -429,15 +519,88 @@
       "dialogue": [
         {
           "speaker": "GUEST 1",
-          "line": "She’s come a long way."
+          "line": "She’s come a long way.",
+          "style_key": "GUEST 1"
         },
         {
           "speaker": "GUEST 2",
-          "line": "And she’s not finished."
+          "line": "And she’s not finished.",
+          "style_key": "GUEST 2"
         }
       ],
       "audio_cue": "Sustained applause dipping for intimate front-table exchange; final dark resonant piano chord and low strings cutting abruptly to silence on black.",
-      "transition": "CUT TO BLACK"
+      "transition": "CUT TO BLACK",
+      "infinitetalk_mode": "infinitetalk_multi",
+      "action_and_gestures": "Two gala guests in the foreground lean close together, gesturing subtly toward the stage as they whisper impressed remarks; the shot settles back onto Madam Tosin on stage smiling graciously for the applauding crowd while her eyes narrow slightly with sharp, relentless focus -> CUT TO BLACK.",
+      "omni_1_2_prompt": "Use this image as the starting frame. Single unbroken 10-second vertical 9:16 closing shot: in the foreground, two tuxedoed gala guests lean toward each other whispering softly with impressed nods toward the stage; focus tightens onto Madam Tosin standing tall at the podium, offering a poised public smile while her eyes remain intensely focused and calculating, ending on a sudden cut to black. Audio: hushed gala whispers, receding applause, deep resonant final cello note cutting sharply to silence."
     }
-  ]
+  ],
+  "locked_google_voices": {
+    "model": "gemini-3.8-flash-tts",
+    "voice_count": 3,
+    "voices": {
+      "VOICE_1_FEMALE_LEAD": {
+        "voice_id": "Kore",
+        "tone": "Firm, rich, composed alto — warm and playful in flashbacks; poised, regal, and commanding as Madam Snow",
+        "assigned_characters": [
+          "TOSIN",
+          "HOUSEKEEPER",
+          "ASSISTANT"
+        ],
+        "role_styles": {
+          "TOSIN_flashback": "warm, joyful, laughing motherly tone, gentle affection",
+          "TOSIN_present": "poised, cool, authoritative female CEO, deliberate measured cadence",
+          "TOSIN_stage": "commanding, inspiring keynote executive addressing a grand gala hall, resonant and confident",
+          "HOUSEKEEPER": "polite, soft-spoken, deferential household staff, calm and formal",
+          "ASSISTANT": "crisp, brisk, attentive executive assistant, polite urgency"
+        }
+      },
+      "VOICE_2_CHILD_YOUTH": {
+        "voice_id": "Puck",
+        "tone": "Bright, expressive, youthful voice — energetic and giggling at age 9; quieter, matured, respectful at age 12",
+        "assigned_characters": [
+          "AMII"
+        ],
+        "role_styles": {
+          "AMII_hook": "excited, breathless laughing 9-year-old boy having fun in the kitchen",
+          "AMII_flashback": "innocent, cheerful 9-year-old boy, bright expressive energy",
+          "AMII_sofa": "sleepy, tender, soft-spoken 8-year-old boy resting on his mother's lap",
+          "AMII_present": "calm, polite, slightly matured 12-year-old boy, quiet restraint"
+        }
+      },
+      "VOICE_3_MALE_ENSEMBLE": {
+        "voice_id": "Charon",
+        "tone": "Deep, warm, grounded male baritone — affectionate dad in flashback, booming announcer and hushed gala guests in present",
+        "assigned_characters": [
+          "GORGE",
+          "PRESENTER",
+          "VOICE ON PHONE",
+          "GUEST 1",
+          "GUEST 2"
+        ],
+        "role_styles": {
+          "GORGE": "warm, amused, loving father walking into the kitchen, gentle chuckle",
+          "VOICE ON PHONE": "urgent, crisp executive aide speaking over a phone line",
+          "PRESENTER": "grand, polished gala master of ceremonies announcing a keynote founder over hall PA",
+          "GUEST 1": "hushed, impressed whisper at a formal corporate gala table",
+          "GUEST 2": "low, knowing, slightly intense whisper leaning in at a gala table"
+        }
+      }
+    }
+  },
+  "edit_structure": {
+    "format": "9:16 Vertical Mobile Cinema (720x1280 @ 24fps)",
+    "editorial_arc": [
+      "0:00–0:04 COLD OPEN ACTION HOOK — 9yo Amii running & slipping playfully in the sunlit kitchen, scattering flour everywhere with laughter -> hard bass sting & flash-cut ('THREE YEARS LATER...')",
+      "ACT 1 (S02-01..02) — Mansion & luxury cars aerial overview -> grand marble chandelier hall -> landing on the old framed family photo",
+      "ACT 2 (S02-03..04) — Flashback payoff: Tosin laughing while wiping flour off Amii's face & arguing playfully ('Why are you helping me?') -> Gorge enters gesturing warmly",
+      "ACT 3 (S02-05..06) — Present day: 12yo Amii walks into the grand hall, talks with Housekeeper, pauses at the photo with a quiet smile",
+      "ACT 4 (S03-01..04) — Madam Snow in dressing room with Assistant -> 4-year Sofa Flashback -> phone call snapping back to cold CEO",
+      "ACT 5 (S04-01..04) — Nexus Global Holdings tower -> Grand Event Hall keynote with commanding stage gestures -> whispering guests -> CUT TO BLACK"
+    ],
+    "recommended_lipsync_gesture_models": {
+      "zero_cost_open_weights": "MeiGen-AI/InfiniteTalk (Single & Multi-Speaker) + Wan 2.2 MultiTalk 14B via deepbeepmeep/WanGP on free Colab T4 GPU, plus optional bytedance/LatentSync lip-sync polish",
+      "low_cost_direct_api": "Google gemini-omni-1.2-flash (Paid Tier: ~$0.023/s 360p draft, $0.07/s 720p HD) for direct 9:16 first-frame-to-video moving & talking characters"
+    }
+  }
 }

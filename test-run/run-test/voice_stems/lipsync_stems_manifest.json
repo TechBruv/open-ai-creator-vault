@@ -1,0 +1,105 @@
+[
+  {
+    "shot_id": "S00-HOOK",
+    "duration_sec": 4.0,
+    "infinitetalk_mode": "i2v_action_only",
+    "keyframe": "frames/frame_03_kitchen_flashback.jpg",
+    "speaker_stems": {
+      "AMII": "voice_stems/shots/S00-HOOK_AMII.wav"
+    },
+    "action_and_gestures": "9-year-old Amii runs excitedly around the kitchen holding a mixing bowl, stumbles playfully against the stool, knocking over a bag of flour and wooden spoons that scatter across the wooden table in a swirling cloud of white dust while he laughs and Tosin reaches out laughing to catch him."
+  },
+  {
+    "shot_id": "S02-03",
+    "duration_sec": 13.4583,
+    "infinitetalk_mode": "infinitetalk_multi",
+    "keyframe": "frames/frame_03_kitchen_flashback.jpg",
+    "speaker_stems": {
+      "AMII": "voice_stems/shots/S02-03_AMII.wav",
+      "TOSIN": "voice_stems/shots/S02-03_TOSIN.wav"
+    },
+    "action_and_gestures": "Tosin laughs warmly, leaning in and gesturing affectionately as she dabs flour off 9-year-old Amii's cheek with a folded kitchen towel; Amii grins wide, raising both flour-dusted hands defensively as he speaks with lively head tilts and shoulder shrugs."
+  },
+  {
+    "shot_id": "S02-04",
+    "duration_sec": 9.0,
+    "infinitetalk_mode": "infinitetalk_multi",
+    "keyframe": "frames/frame_03_kitchen_flashback.jpg",
+    "speaker_stems": {
+      "AMII": "voice_stems/shots/S02-04_AMII.wav",
+      "GORGE": "voice_stems/shots/S02-04_GORGE.wav"
+    },
+    "action_and_gestures": "Gorge strides warmly into the kitchen doorway with an amused smile, gesturing proudly toward Amii; Amii twists eagerly toward his father pointing at his own flour-covered cheek with both hands; Tosin chuckles beside him and all three share warm laughter."
+  },
+  {
+    "shot_id": "S02-05",
+    "duration_sec": 10.0,
+    "infinitetalk_mode": "infinitetalk_multi",
+    "keyframe": "frames/frame_04_amii_arrives.jpg",
+    "speaker_stems": {
+      "AMII": "voice_stems/shots/S02-05_AMII.wav",
+      "HOUSEKEEPER": "voice_stems/shots/S02-05_HOUSEKEEPER.wav"
+    },
+    "action_and_gestures": "12-year-old Amii walks briskly into the foyer adjusting the strap of his school backpack over his shoulder; the Housekeeper bows her head respectfully and speaks; Amii pauses, looks up toward the sweeping staircase with a subtle questioning tilt of his head as they converse."
+  },
+  {
+    "shot_id": "S03-01",
+    "duration_sec": 11.5,
+    "infinitetalk_mode": "infinitetalk_multi",
+    "keyframe": "frames/frame_05_madam_snow_mirror.jpg",
+    "speaker_stems": {
+      "MIXED_GOOGLE_TTS": "voice_stems/shots/S03-01_DIALOGUE.wav"
+    },
+    "action_and_gestures": "Tosin stands regal before the illuminated mirror scrolling her phone with composed precision while her Assistant delicately adjusts her black satin lapel and steps back attentively as they exchange crisp business dialogue; Tosin lifts her chin, gesturing subtly with one hand as she gives instructions."
+  },
+  {
+    "shot_id": "S03-03",
+    "duration_sec": 10.2083,
+    "infinitetalk_mode": "infinitetalk_multi",
+    "keyframe": "frames/frame_06_sofa_flashback.jpg",
+    "speaker_stems": {
+      "MIXED_GOOGLE_TTS": "voice_stems/shots/S03-03_DIALOGUE.wav"
+    },
+    "action_and_gestures": "On the warm sunlit sofa, Tosin gently threads her fingers through young Amii's curls while gazing down tenderly; young Amii looks up softly from her lap as he whispers, then gently closes his eyes with a peaceful sigh as she smiles down affectionately."
+  },
+  {
+    "shot_id": "S03-04",
+    "duration_sec": 8.0,
+    "infinitetalk_mode": "infinitetalk_single",
+    "keyframe": "frames/frame_05_madam_snow_mirror.jpg",
+    "speaker_stems": {
+      "MIXED_GOOGLE_TTS": "voice_stems/shots/S03-04_DIALOGUE.wav"
+    },
+    "action_and_gestures": "Back in the dressing room, Tosin sets the photograph gently down as her phone vibrates; her face instantly hardens back into Madam Snow; she raises the phone to her ear, speaks crisply, hangs up, gathers her handbag with decisive energy, and turns toward the door."
+  },
+  {
+    "shot_id": "S04-02",
+    "duration_sec": 11.6667,
+    "infinitetalk_mode": "infinitetalk_single",
+    "keyframe": "frames/frame_08_grand_stage.jpg",
+    "speaker_stems": {
+      "MIXED_GOOGLE_TTS": "voice_stems/shots/S04-02_PRESENTER.wav"
+    },
+    "action_and_gestures": "Applause erupts across the candlelit gala tables as guests turn and clap; Madam Tosin Damilare strides confidently up to the illuminated glass podium, adjusts her stance with regal composure, and surveys the entire grand hall as stage spotlights frame her."
+  },
+  {
+    "shot_id": "S04-03",
+    "duration_sec": 27.9583,
+    "infinitetalk_mode": "infinitetalk_single",
+    "keyframe": "frames/frame_08_grand_stage.jpg",
+    "speaker_stems": {
+      "MIXED_GOOGLE_TTS": "voice_stems/shots/S04-03_TOSIN.wav"
+    },
+    "action_and_gestures": "Commanding the stage behind the glass podium, Madam Tosin sweeps her gaze across the hall, lifting one open hand in a measured authoritative gesture as she delivers her keynote speech, pausing deliberately before her defining final line as applause swells."
+  },
+  {
+    "shot_id": "S04-04",
+    "duration_sec": 10.0,
+    "infinitetalk_mode": "infinitetalk_multi",
+    "keyframe": "frames/frame_08_grand_stage.jpg",
+    "speaker_stems": {
+      "MIXED_GOOGLE_TTS": "voice_stems/shots/S04-04_GUESTS.wav"
+    },
+    "action_and_gestures": "Two gala guests in the foreground lean close together, gesturing subtly toward the stage as they whisper impressed remarks; the shot settles back onto Madam Tosin on stage smiling graciously for the applauding crowd while her eyes narrow slightly with sharp, relentless focus -> CUT TO BLACK."
+  }
+]

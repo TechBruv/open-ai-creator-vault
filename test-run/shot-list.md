@@ -1,224 +1,148 @@
-# Production Shot List & Director's Bible — *Madam Snow* (Scenes 2–4)
+# Madam Snow (Scenes 2–4) — 9:16 Vertical Director's Cut Shot List
 
-- **Source Screenplay:** [`test-run/script.txt`](./script.txt)
-- **Machine-Readable Storyboard & Prompts:** [`test-run/storyboard-and-prompts.json`](./storyboard-and-prompts.json)
-- **Format:** `9:16` (`720x1280`, `24 fps`)
-- **Total Shots:** `14` shots across **3 Present Scenes** + **2 Flashbacks**
-- **Estimated Total Runtime:** `124 seconds` (`2m 04s`)
-- **Prompt Architecture References (from `data/catalog.json`):** `Wan-Video/Wan2.2`, `deepbeepmeep/WanGP`, `Lightricks/LTX-2`, `gnipbao/happywan-45s-prompt-skill`, `SuncNoob/happywan-auteur`
+- **Format:** `9:16 Vertical` (`720×1280 @ 24fps` — Shorts / Reels / TikTok ready)
+- **Total Shots:** `15` (including 4s Cold Open Action Hook) · Nominal Runtime: `128s`
+- **Audio Engine:** **Google `gemini-3.8-flash-tts`** — **3 Locked Studio Voices** (`Kore`, `Puck`, `Charon`) with per-line acting style annotations + isolated per-speaker WAV stems for lip-sync
+- **Talking + Gesturing Video Engines:**
+  - **Primary (Direct API, if Paid Tier):** `gemini-omni-1.2-flash` (9:16 first-frame-to-video, full motion + gestures + dialogue)
+  - **\$0 Open-Weights Lip-Sync + Body Gestures (Free Colab T4):** `MeiGen-AI/InfiniteTalk` (Single & Multi-Speaker) + `Wan 2.2 MultiTalk 14B` inside `deepbeepmeep/WanGP`, driven directly by the locked Google TTS WAV stems (+ optional `bytedance/LatentSync` polish)
 
----
+## Locked 3-Voice Google Studio Cast (`gemini-3.8-flash-tts`)
 
-## 1. Character Bible (Locked Visual Anchors)
+| Voice Slot | Google Studio Voice | Assigned Characters | Vocal Direction |
+|---|---|---|---|
+| **Voice 1** | **`Kore`** (Firm Alto) | Tosin / Madam Snow, Housekeeper, Assistant | Warm playful mom in flashbacks -> regal icy CEO in present; distinct acting styles for staff |
+| **Voice 2** | **`Puck`** (Bright Youth) | Amii (Ages 8–9 & 12) | Energetic laughing kid in hook/kitchen -> sleepy tender boy on sofa -> quiet composed 12yo in present |
+| **Voice 3** | **`Charon`** (Deep Baritone) | Gorge, Presenter, Voice on Phone, Gala Guests | Loving dad in flashback -> booming gala MC -> hushed impressed guests |
 
-> Consistent face, hairstyle, wardrobe, and voice cues locked across all 14 shots to prevent drift in I2V / T2V generations.
+## Shot-by-Shot Breakdown (Hook-First Retention Edit)
 
-| Character | Timeline / Age | Visual Anchors & Wardrobe | Vocal / Behavioral Cadence |
-| :--- | :--- | :--- | :--- |
-| **Tosin Damilare ("Madam Snow")** | Present (Late 30s–Early 40s) | Contemporary upscale Nigerian billionaire-executive aesthetic; rich dark brown skin, high cheekbones, sleek sculpted low chignon bun, refined natural-glam makeup; impeccably tailored floor-length black architectural evening gown with structured satin lapels, understated diamond studs, thin platinum wristwatch, structured black leather handbag. | Measured, calm, low-register Nigerian-English executive cadence; restrained gestures; maternal warmth buried under poise. |
-| **Tosin Damilare** | Flashback (3–4 yrs earlier, Mid 30s) | Visibly softer, unguarded, bright genuine laugh; loose soft natural curls/twist-out, minimal bare-skin glow. **Kitchen (3 yrs ago):** warm cream cotton shirt under mustard-ochre linen apron dusted with flour. **Living Room (4 yrs ago):** soft dusty-rose breathable cotton house dress. | Playful, lyrical, deeply affectionate maternal warmth. |
-| **Amii Damilare** | Present (Age 12) | Naturally matured Nigerian pre-teen boy, expressive thoughtful eyes, neat well-moisturized short curly fade; tailored private-academy attire (deep navy blazer/polo over crisp white shirt, charcoal trousers, dark leather-trimmed school bag slung over one shoulder). | Polite, softly spoken, observant, quietly missing closeness. |
-| **Amii Damilare** | Flashback (Age 8–9) | Rounder childhood cheeks, soft bouncy tight curls, bright carefree smile. **Kitchen (Age 9):** casual striped cotton t-shirt, white flour smeared playfully on cheek & nose. **Living Room (Age 8):** soft sky-blue home t-shirt & shorts. | Bright, eager, affectionate child's voice. |
-| **Gorge Damilare** | Flashback (3 yrs earlier, Late 30s) | Warm handsome Nigerian man, neatly trimmed short beard, close-cropped hair, gentle laugh lines; relaxed light-blue rolled-sleeve cotton button-down shirt and casual dark trousers. | Warm baritone, playful, reassuring family anchor. |
-| **Housekeeper** | Present (Mid 40s) | Poised Nigerian woman, neat braided bun, immaculate charcoal-grey domestic tunic with crisp white piping. | Deferential, hushed, formal household etiquette. |
-| **Executive Assistant** | Present (Late 20s) | Sharp young Nigerian professional woman, sleek braided ponytail, tailored charcoal blazer over ivory silk blouse, subtle earpiece. | Crisp, brisk, respectful executive tone. |
-| **Presenter (MC)** | Present (40s) | Polished corporate announcer heard over grand ballroom PA (classic black tuxedo if seen wide). | Resonant broadcast baritone with light grand-hall reverb. |
-| **Gala Guests (Guest 1, Guest 2 & VIPs)** | Present (30s–60s) | Affluent Nigerian & international executives, investors, and government dignitaries in bespoke tuxedos, tailored dark suits, structured contemporary agbada, and silk evening gowns. **Guest 1:** Distinguished Nigerian male investor (50s, midnight-blue tuxedo). **Guest 2:** Sharp female executive (40s, emerald silk evening gown). | Refined whispered admiration & wary intrigue. |
+### `S00-HOOK` — COLD OPEN HOOK — ACTION TEASE (3 YEARS EARLIER) (4s · `flashback` · `i2v_action_only`)
+- **Location:** INT. OLD DAMILARE FAMILY HOME — KITCHEN — MORNING (COLD OPEN)
+- **Movement & Gestures:** 9-year-old Amii runs excitedly around the kitchen holding a mixing bowl, stumbles playfully against the stool, knocking over a bag of flour and wooden spoons that scatter across the wooden table in a swirling cloud of white dust while he laughs and Tosin reaches out laughing to catch him.
+- **Dialogue:**
+  - **AMII** (`AMII_hook`): *"Whoa—! Watch out, Ma!"*
+- **Gemini Omni 1.2 Flash Prompt:** Use this image as the starting frame. Continuous 4-second high-energy vertical 9:16 handheld action shot: the 9-year-old boy darts excitedly beside the wooden kitchen counter, stumbles playfully, and accidentally knocks a bowl and bag of flour so a bright cloud of white baking flour puffs into the golden sunbeams and utensils scatter as he bursts out laughing and his mother reaches out smiling to steady him. Warm morning sunlight, cinematic motion blur, realistic physics. Sound: bright child laughter, clattering bowl, dramatic low orchestral sting at 3.5 seconds.
+- **Transition:** HARD FLASH CUT TO PRESENT (SUPER: THREE YEARS LATER...)
 
----
-
-## 2. Visual Style Guide
-
-### Present Timeline — *Architectural Luxury & Quiet Distance*
-- **Setting Tone:** Contemporary upscale Nigerian elite architecture (Ikoyi / Banana Island / Victoria Island & Eko Atlantic Lagos corporate grandeur).
-- **Palette:** Cool alabaster & white-veined marble, obsidian black, brushed champagne brass, twilight slate-blue, deep midnight navy, crisp glass reflections.
-- **Lighting:** Controlled architectural uplighting, gleaming crystal chandelier speculars, sculpted vanity mirror rim lighting, dramatic high-contrast stage key & rim lights.
-- **Camera Language:** Composed, disciplined single-move choreography — sweeping aerial drone, gliding Steadicam tracks, poised tripod/dolly push-ins (`24mm–85mm` anamorphic cinema look).
-
-### Flashback Timeline — *Warm Golden Domestic Intimacy*
-- **Setting Tone:** Modest, warm, lived-in Nigerian middle-class family home filled with genuine laughter and closeness.
-- **Palette:** Golden amber sunlight, honey ochre, terracotta, soft cream linen, muted dusty rose.
-- **Lighting:** Natural diagonal morning/late-afternoon window sunlight, soft glowing dust/flour motes, gently lifted shadows and lower contrast.
-- **Camera Language:** Gentle handheld intimacy with subtle breathing movement, shallow `50mm` portrait lenses, warm 35mm organic grain & halation.
-
-### Prompt Engineering Guardrails
-- **One dominant camera movement per shot** (prevents Wan 2.2 / HappyWan motion jitter).
-- **1–2 physical beats per shot** so actions complete cleanly within duration.
-- **Native Audio-Video (LTX-2):** Synchronized visual motion + exact spoken lines + voice timbre + action-bound foley + score cues in a single cohesive paragraph.
-- **Global Negative Guardrail:** No subtitles, no captions, no watermarks, no UI overlays, no distorted hands/faces; preserve only scripted diegetic text (`NEXUS GLOBAL HOLDINGS`).
-
----
-
-## 3. Master Shot Schedule
-
-| Shot ID | Scene | Timeline | Dur | Location | Primary Camera Move | Dialogue Speakers | Transition |
-| :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **S02-01** | Scene 2 — A Different World | Present | 8s | EXT. Elara Heights — Damilare Residence (6:35 PM) | Wide aerial drone glide descending to mansion | *(none)* | CUT TO |
-| **S02-02** | Scene 2 — A Different World | Present | 7s | INT. Damilare Residence — Main Hall (Evening) | Slow Steadicam push-in to family photo | *(none)* | MATCH DISSOLVE |
-| **S02-03** | Scene 2 — Flashback (3 Yrs Earlier) | **Flashback** | 10s | INT. Old Family Home — Kitchen (Morning) | Gentle handheld intimate 2-shot | TOSIN, AMII | CONTINUOUS CUT |
-| **S02-04** | Scene 2 — Flashback (3 Yrs Earlier) | **Flashback** | 9s | INT. Old Family Home — Kitchen (Morning) | Warm handheld slight pan to Gorge entering | GORGE, AMII | CUT BACK TO PRESENT |
-| **S02-05** | Scene 2 — A Different World | Present | 10s | INT. Damilare Residence — Main Hall (Evening) | Photo focus rack + pan to 12yo Amii entering | HOUSEKEEPER, AMII | CONTINUOUS CUT |
-| **S02-06** | Scene 2 — A Different World | Present | 6s | INT. Damilare Residence — Main Hall (Evening) | Slow lateral dolly as Amii pauses at photo & climbs | *(none)* | CUT TO |
-| **S03-01** | Scene 3 — The Woman They Call Madam Snow | Present | 10s | INT. Tosin's Private Dressing Room (Evening) | Slow composed dolly-in on mirror & assistant | ASSISTANT, TOSIN | CONTINUOUS CUT |
-| **S03-02** | Scene 3 — The Woman They Call Madam Snow | Present | 6s | INT. Tosin's Private Dressing Room (Evening) | Intimate push-in as Tosin lifts young Amii photo | *(none)* | SOFT DISSOLVE |
-| **S03-03** | Scene 3 — Flashback (4 Yrs Earlier) | **Flashback** | 10s | INT. Old Family Home — Living Room (Afternoon) | Gentle handheld close-medium by sunlit sofa | AMII, TOSIN | CUT BACK TO PRESENT |
-| **S03-04** | Scene 3 — The Woman They Call Madam Snow | Present | 8s | INT. Tosin's Private Dressing Room (Evening) | Steady medium shot with crisp rise on phone call | TOSIN, VOICE ON PHONE | CUT TO |
-| **S04-01** | Scene 4 — The Price of a Name | Present | 8s | EXT. Nexus Global Holdings — HQ (Night) | Slow majestic crane tilt rising up glass tower | *(none)* | CUT TO |
-| **S04-02** | Scene 4 — The Price of a Name | Present | 9s | INT. Nexus Global Holdings — Grand Event Hall | Sweeping Steadicam across gala to stage intro | PRESENTER | CONTINUOUS CUT |
-| **S04-03** | Scene 4 — The Price of a Name | Present | 13s | INT. Nexus Global Holdings — Grand Event Hall | Slow commanding push-in on Tosin's keynote | TOSIN | CUT TO |
-| **S04-04** | Scene 4 — The Price of a Name | Present | 10s | INT. Nexus Global Holdings — Grand Event Hall | Lateral VIP pan to Guests 1 & 2 → tight CU Tosin | GUEST 1, GUEST 2 | **CUT TO BLACK** |
-
----
-
-## 4. Detailed Shot-by-Shot Breakdown
-
-### SCENE 2 — A DIFFERENT WORLD
-
-#### `S02-01` — Aerial Arrival over Elara Heights (`Present` | `8s`)
+### `S02-01` — SCENE 2 — A DIFFERENT WORLD (8s · `present` · `i2v_action_only`)
 - **Location:** EXT. ELARA HEIGHTS — DAMILARE RESIDENCE — EVENING (6:35 PM)
-- **Camera:** Wide aerial drone glide descending smoothly across Elara Heights toward the Damilare mansion entrance.
-- **Lighting & Palette:** Cool twilight blue-hour sky (6:35 PM), warm architectural LED uplights, glowing turquoise infinity pool, gate spotlights.
-- **Audio Cue:** Slow orchestral composition begins — gentle strings, deep piano notes, distant city twilight ambience.
-- **Dialogue:** *(None)*
-- **Transition:** `CUT TO`
+- **Movement & Gestures:** Wide sweeping vertical drone glide descending smoothly across Elara Heights mansions, glistening infinity pool, uniformed guards shifting posture at the gate, and black luxury SUVs lined along the forecourt.
+- **Gemini Omni 1.2 Flash Prompt:** Use this image as the starting frame. Single unbroken 8-second vertical 9:16 cinematic aerial drone shot descending smoothly over Elara Heights luxury mansions toward the grand Damilare residence, sweeping past palm trees swaying in the 6:35 PM breeze, shimmering swimming pool water, uniformed guards standing watch at the gate, and gleaming black luxury SUVs parked outside. Audio: slow melancholic orchestral strings and deep piano notes with distant twilight city ambience. No dialogue.
+- **Transition:** CUT TO
 
-#### `S02-02` — The Spotless Marble Hall & Framed Memory (`Present` | `7s`)
+### `S02-02` — SCENE 2 — A DIFFERENT WORLD (7s · `present` · `i2v_action_only`)
 - **Location:** INT. DAMILARE RESIDENCE — MAIN HALL — EVENING
-- **Camera:** Smooth slow Steadicam push-in across the chandelier-lit foyer settling into a close-up on the older framed family photograph (Amii, Tosin, Gorge).
-- **Lighting & Palette:** Cool polished veined marble, warm crystal chandelier gleam, deep architectural evening shadows.
-- **Audio Cue:** Soft footsteps on marble, faint silver tray clink; orchestral strings soften into a tender solo piano motif.
-- **Dialogue:** *(None)*
-- **Transition:** `MATCH DISSOLVE TO FLASHBACK (THREE YEARS EARLIER)`
+- **Movement & Gestures:** Housekeeper walks gracefully across the polished marble floor carrying a silver tray while a second staff member adjusts white orchids; camera glides smoothly down to linger on the old framed family photo on the console table.
+- **Gemini Omni 1.2 Flash Prompt:** Use this image as the starting frame. Single unbroken 7-second vertical 9:16 cinema dolly shot inside the marble chandelier foyer: the uniformed housekeeper walks smoothly across the polished floor holding a silver tray while the employee adjusts tall white orchids in the background; the camera smoothly descends and pushes in toward the brushed-brass framed family photograph in the foreground. Audio: quiet footsteps on marble, gentle orchestral strings softening to a single tender piano note. No dialogue.
+- **Transition:** MATCH DISSOLVE TO FLASHBACK (THREE YEARS EARLIER)
 
-#### `S02-03` — Flashback: Flour on Amii's Cheek (`Flashback` | `10s`)
-- **Location:** INT. OLD DAMILARE FAMILY HOME — KITCHEN — MORNING (3 Years Earlier)
-- **Camera:** Gentle handheld medium two-shot with subtle intimate breathing motion.
-- **Lighting & Palette:** Warm golden morning sunlight streaming through the kitchen window, glowing floating flour particles, amber-cream palette, soft lifted contrast.
-- **Audio Cue:** Morning birdsong, soft cloth rustle, light acoustic piano memory motif, genuine joyful laughter.
+### `S02-03` — SCENE 2 — FLASHBACK (THREE YEARS EARLIER) (10s · `flashback` · `infinitetalk_multi`)
+- **Location:** INT. OLD DAMILARE FAMILY HOME — KITCHEN — MORNING
+- **Movement & Gestures:** Tosin laughs warmly, leaning in and gesturing affectionately as she dabs flour off 9-year-old Amii's cheek with a folded kitchen towel; Amii grins wide, raising both flour-dusted hands defensively as he speaks with lively head tilts and shoulder shrugs.
 - **Dialogue:**
-  - **TOSIN:** "Look at you. What have you done to yourself?"
-  - **AMII:** "I was helping!"
-  - **TOSIN:** "Helping me or making more work for me?"
-- **Transition:** `CONTINUOUS CUT`
+  - **TOSIN** (`TOSIN_flashback`): *"Look at you. What have you done to yourself?"*
+  - **AMII** (`AMII_flashback`): *"I was helping!"*
+  - **TOSIN** (`TOSIN_flashback`): *"Helping me or making more work for me?"*
+- **Gemini Omni 1.2 Flash Prompt:** Use this image as the starting frame. Single unbroken 10-second vertical 9:16 sunlit flashback shot: the laughing mother leans closer and wipes white flour off her smiling 9-year-old son's cheek with a towel, speaking teasingly with warm expressive facial gestures while the boy grins, waves his flour-dusted hands defensively, and laughs back. Floating flour dust glows in warm morning sunlight. Natural head motion, animated hand gestures, accurate lip movement.
+- **Transition:** CONTINUOUS CUT
 
-#### `S02-04` — Flashback: Gorge Joins the Little Chef (`Flashback` | `9s`)
-- **Location:** INT. OLD DAMILARE FAMILY HOME — KITCHEN — MORNING (3 Years Earlier)
-- **Camera:** Warm handheld slight pan from Amii and Tosin to Gorge stepping smiling into the kitchen doorway, holding on all three laughing.
-- **Lighting & Palette:** Luminous honey-gold morning backlight, warm natural wood tones, soft shallow depth of field.
-- **Audio Cue:** Warm overlapping family laughter, soft nostalgic strings fading out cleanly on return to present.
+### `S02-04` — SCENE 2 — FLASHBACK (THREE YEARS EARLIER) (9s · `flashback` · `infinitetalk_multi`)
+- **Location:** INT. OLD DAMILARE FAMILY HOME — KITCHEN — MORNING
+- **Movement & Gestures:** Gorge strides warmly into the kitchen doorway with an amused smile, gesturing proudly toward Amii; Amii twists eagerly toward his father pointing at his own flour-covered cheek with both hands; Tosin chuckles beside him and all three share warm laughter.
 - **Dialogue:**
-  - **GORGE:** "I think we have a little chef in the family."
-  - **AMII:** "Dad, look!"
-  - **GORGE:** "Very professional."
-- **Transition:** `CUT BACK TO PRESENT`
+  - **GORGE** (`GORGE`): *"I think we have a little chef in the family."*
+  - **AMII** (`AMII_flashback`): *"Dad, look!"*
+  - **GORGE** (`GORGE`): *"Very professional."*
+- **Gemini Omni 1.2 Flash Prompt:** Use this image as the starting frame. Single unbroken 9-second vertical 9:16 warm sunlit flashback: the father steps forward from the doorway smiling and gesturing warmly toward the boy; the 9-year-old boy turns eagerly toward his father pointing playfully at the flour on his own cheek while the mother laughs beside them and all three break into natural family laughter. Lively gestures, natural eye contact, warm golden film lighting.
+- **Transition:** CUT BACK TO PRESENT
 
-#### `S02-05` — Twelve-Year-Old Amii Returns Home (`Present` | `10s`)
+### `S02-05` — SCENE 2 — A DIFFERENT WORLD (10s · `present` · `infinitetalk_multi`)
 - **Location:** INT. DAMILARE RESIDENCE — MAIN HALL — EVENING
-- **Camera:** Starts locked on the framed family photo as the housekeeper passes, then smoothly racks focus and pans to twelve-year-old Amii entering with his school bag over one shoulder.
-- **Lighting & Palette:** Cool marble evening tones, crisp chandelier sheen, quiet affluent emptiness.
-- **Audio Cue:** Heavy front door closing softly; cool slow orchestral music gradually returns; polite echoing voices in the vast marble hall.
+- **Movement & Gestures:** 12-year-old Amii walks briskly into the foyer adjusting the strap of his school backpack over his shoulder; the Housekeeper bows her head respectfully and speaks; Amii pauses, looks up toward the sweeping staircase with a subtle questioning tilt of his head as they converse.
 - **Dialogue:**
-  - **HOUSEKEEPER:** "Good evening, young master."
-  - **AMII:** "Good evening."
-  - **AMII:** "Has Ma returned?"
-  - **HOUSEKEEPER:** "Madam Snow is upstairs, sir."
-- **Transition:** `CONTINUOUS CUT`
+  - **HOUSEKEEPER** (`HOUSEKEEPER`): *"Good evening, young master."*
+  - **AMII** (`AMII_present`): *"Good evening."*
+  - **AMII** (`AMII_present`): *"Has Ma returned?"*
+  - **HOUSEKEEPER** (`HOUSEKEEPER`): *"Madam Snow is upstairs, sir."*
+- **Gemini Omni 1.2 Flash Prompt:** Use this image as the starting frame. Single unbroken 10-second vertical 9:16 prestige drama shot: the 12-year-old boy walks steadily across the marble hall adjusting his school bag strap; the housekeeper inclines her head politely and speaks to him; the boy stops, responds politely, and glances up toward the grand marble staircase as she replies. Natural subtle posture, realistic walking motion, expressive eyes and lip sync.
+- **Transition:** CONTINUOUS CUT
 
-#### `S02-06` — Amii's Quiet Pause by the Photograph (`Present` | `6s`)
+### `S02-06` — SCENE 2 — A DIFFERENT WORLD (6s · `present` · `i2v_action_only`)
 - **Location:** INT. DAMILARE RESIDENCE — MAIN HALL — EVENING
-- **Camera:** Slow lateral dolly tracking beside Amii as he nods, pauses briefly at the photograph with a small smile, and ascends the grand staircase.
-- **Lighting & Palette:** Cool alabaster marble foyer with a delicate warm highlight catching Amii's face as he looks at the photo.
-- **Audio Cue:** Soft footsteps pausing on marble then continuing upstairs; wistful cello and piano notes lingering.
-- **Dialogue:** *(None)*
-- **Transition:** `CUT TO`
+- **Movement & Gestures:** Amii walks toward the curved staircase, slows down beside the framed family photograph, pauses to gaze down at it with a quiet bittersweet smile, then turns and begins climbing the marble stairs.
+- **Gemini Omni 1.2 Flash Prompt:** Use this image as the starting frame. Single unbroken 6-second vertical 9:16 emotional shot: the 12-year-old boy walks past the dark marble console table, pauses beside the framed family photograph, gazes softly down at it as a gentle bittersweet smile touches his lips, then turns and walks up the marble staircase. Audio: quiet footsteps and warm returning orchestral strings. No dialogue.
+- **Transition:** CUT TO
 
----
-
-### SCENE 3 — THE WOMAN THEY CALL MADAM SNOW
-
-#### `S03-01` — Madam Snow Prepares (`Present` | `10s`)
+### `S03-01` — SCENE 3 — THE WOMAN THEY CALL MADAM SNOW (10s · `present` · `infinitetalk_multi`)
 - **Location:** INT. DAMILARE RESIDENCE — TOSIN'S PRIVATE DRESSING ROOM — EVENING
-- **Camera:** Slow composed dolly-in capturing Tosin and her poised mirror reflection as her assistant makes a final collar adjustment; `NEXUS GLOBAL HOLDINGS` folder and open jewelry box visible on table.
-- **Lighting & Palette:** Crisp cool vanity rim lighting, obsidian black fabrics, dark stone, brushed silver and champagne accents.
-- **Audio Cue:** Quiet luxury room tone, subtle fabric rustle, smartphone tap, brisk composed dialogue over subdued tense strings.
+- **Movement & Gestures:** Tosin stands regal before the illuminated mirror scrolling her phone with composed precision while her Assistant delicately adjusts her black satin lapel and steps back attentively as they exchange crisp business dialogue; Tosin lifts her chin, gesturing subtly with one hand as she gives instructions.
 - **Dialogue:**
-  - **ASSISTANT:** "Madam, your car is ready."
-  - **TOSIN:** "And the documents?"
-  - **ASSISTANT:** "Already sent to the office."
-  - **TOSIN:** "Good. Make sure the directors have the revised figures before the meeting."
-  - **ASSISTANT:** "Yes, Madam."
-- **Transition:** `CONTINUOUS CUT`
+  - **ASSISTANT** (`ASSISTANT`): *"Madam, your car is ready."*
+  - **TOSIN** (`TOSIN_present`): *"And the documents?"*
+  - **ASSISTANT** (`ASSISTANT`): *"Already sent to the office."*
+  - **TOSIN** (`TOSIN_present`): *"Good. Make sure the directors have the revised figures before the meeting."*
+  - **ASSISTANT** (`ASSISTANT`): *"Yes, Madam."*
+- **Gemini Omni 1.2 Flash Prompt:** Use this image as the starting frame. Single unbroken 12-second vertical 9:16 luxury drama shot: the executive woman checks her smartphone calmly while her assistant adjusts the shoulder of her black evening gown and steps back respectfully; they speak briskly back and forth as the executive gives crisp instructions with poised micro-gestures and composed authority. Cool architectural vanity lighting, natural hand and head motion, crisp lip-sync.
+- **Transition:** CONTINUOUS CUT
 
-#### `S03-02` — A Crack in the Armor (`Present` | `6s`)
+### `S03-02` — SCENE 3 — THE WOMAN THEY CALL MADAM SNOW (6s · `present` · `i2v_action_only`)
 - **Location:** INT. DAMILARE RESIDENCE — TOSIN'S PRIVATE DRESSING ROOM — EVENING
-- **Camera:** Intimate slow push-in on Tosin alone before the mirror as her expression softens and she gently lifts the small photograph of herself holding young Amii.
-- **Lighting & Palette:** Sculpted evening mirror light catching subtle vulnerability in Tosin's eyes against shadowy dark marble.
-- **Audio Cue:** Soft retreating assistant footsteps fading to near silence; delicate silver frame lift; single fragile solo piano note.
-- **Dialogue:** *(None)*
-- **Transition:** `SOFT DISSOLVE TO FLASHBACK (FOUR YEARS EARLIER)`
+- **Movement & Gestures:** Left alone after the assistant steps back, Tosin's cold executive expression softens as her eyes drop to the small framed photograph beside the jewelry box; she slowly reaches down and picks up the frame with gentle fingers.
+- **Gemini Omni 1.2 Flash Prompt:** Use this image as the starting frame. Single unbroken 6-second vertical 9:16 intimate character shot: standing alone before the mirror, the woman's poised gaze softens as she notices the small framed photograph of her and her young son beside the jewelry box; she slowly reaches down, picks up the frame tenderly, and studies it in quiet stillness. Audio: soft subdued piano chord. No dialogue.
+- **Transition:** SOFT DISSOLVE TO FLASHBACK (FOUR YEARS EARLIER)
 
-#### `S03-03` — Flashback: "Stay With Me" (`Flashback` | `10s`)
-- **Location:** INT. OLD DAMILARE FAMILY HOME — LIVING ROOM — AFTERNOON (4 Years Earlier)
-- **Camera:** Gentle, intimate handheld close-medium shot resting beside the sunlit sofa as Tosin strokes 8-year-old Amii's curls while his head rests on her lap.
-- **Lighting & Palette:** Golden late-afternoon sunlight filtering through sheer white curtains, soft dusty-rose and amber tones, dreamy 35mm softness.
-- **Audio Cue:** Warm quiet afternoon room tone, gentle breeze, tender whispered voices, lush muted strings and solo piano.
+### `S03-03` — SCENE 3 — FLASHBACK (FOUR YEARS EARLIER) (10s · `flashback` · `infinitetalk_multi`)
+- **Location:** INT. OLD DAMILARE FAMILY HOME — LIVING ROOM — AFTERNOON
+- **Movement & Gestures:** On the warm sunlit sofa, Tosin gently threads her fingers through young Amii's curls while gazing down tenderly; young Amii looks up softly from her lap as he whispers, then gently closes his eyes with a peaceful sigh as she smiles down affectionately.
 - **Dialogue:**
-  - **AMII:** "Ma, are you going somewhere?"
-  - **TOSIN:** "Not yet, sweetheart."
-  - **AMII:** "Stay with me."
-  - **TOSIN:** "I’m right here."
-- **Transition:** `CUT BACK TO PRESENT`
+  - **AMII** (`AMII_sofa`): *"Ma, are you going somewhere?"*
+  - **TOSIN** (`TOSIN_flashback`): *"Not yet, sweetheart."*
+  - **AMII** (`AMII_sofa`): *"Stay with me."*
+  - **TOSIN** (`TOSIN_flashback`): *"I’m right here."*
+- **Gemini Omni 1.2 Flash Prompt:** Use this image as the starting frame. Single unbroken 10-second vertical 9:16 tender golden-afternoon flashback: seated on the cozy sofa, the mother gently strokes her 8-year-old son's curly hair with slow affectionate fingers; the boy looks up softly from her lap as they whisper gently to each other, then peacefully closes his eyes while she smiles warmly down at him. Sunbeams drift through sheer curtains, tender realistic motion and lip-sync.
+- **Transition:** CUT BACK TO PRESENT
 
-#### `S03-04` — Duty Calls Madam Snow (`Present` | `8s`)
+### `S03-04` — SCENE 3 — THE WOMAN THEY CALL MADAM SNOW (8s · `present` · `infinitetalk_single`)
 - **Location:** INT. DAMILARE RESIDENCE — TOSIN'S PRIVATE DRESSING ROOM — EVENING
-- **Camera:** Steady medium shot with subtle crisp rise as Tosin places the photo back down, answers her ringing phone with hardened focus, and picks up her handbag.
-- **Lighting & Palette:** Cool evening vanity light returning abruptly, cold screen glow across jawline, sleek black-and-silver contrast.
-- **Audio Cue:** Soft frame tap on marble, crisp smartphone ringtone, filtered phone voice, assertive click of handbag clasp, deeper orchestral strings swelling.
+- **Movement & Gestures:** Back in the dressing room, Tosin sets the photograph gently down as her phone vibrates; her face instantly hardens back into Madam Snow; she raises the phone to her ear, speaks crisply, hangs up, gathers her handbag with decisive energy, and turns toward the door.
 - **Dialogue:**
-  - **TOSIN:** "Yes?"
-  - **VOICE ON PHONE:** "Madam Snow, they’re waiting for you."
-  - **TOSIN:** "I’ll be there shortly."
-  - **TOSIN:** "Let’s go."
-- **Transition:** `CUT TO`
+  - **TOSIN** (`TOSIN_present`): *"Yes?"*
+  - **VOICE ON PHONE** (`VOICE ON PHONE`): *"Madam Snow, they’re waiting for you."*
+  - **TOSIN** (`TOSIN_present`): *"I’ll be there shortly."*
+  - **TOSIN** (`TOSIN_present`): *"Let’s go."*
+- **Gemini Omni 1.2 Flash Prompt:** Use this image as the starting frame. Single unbroken 8-second vertical 9:16 dramatic transition shot: the executive woman sets the photograph gently back onto the marble console as her smartphone lights up; her expression shifts immediately from warmth to cool resolve as she answers the call, speaks two crisp lines, ends the call, picks up her handbag decisively, and strides toward the exit. Sharp posture shift, crisp lip-sync.
+- **Transition:** CUT TO
 
----
-
-### SCENE 4 — THE PRICE OF A NAME
-
-#### `S04-01` — Nexus Global Holdings Tower (`Present` | `8s`)
+### `S04-01` — SCENE 4 — THE PRICE OF A NAME (8s · `present` · `i2v_action_only`)
 - **Location:** EXT. NEXUS GLOBAL HOLDINGS — CORPORATE HEADQUARTERS — NIGHT
-- **Camera:** Slow majestic crane tilt rising from the bustling illuminated valet entrance (`NEXUS GLOBAL HOLDINGS` metallic sign, luxury arrivals, photographer flashes) up the gleaming glass skyscraper.
-- **Lighting & Palette:** Deep cobalt night sky, glowing metropolitan reflections across glass facade, warm lobby spill, crisp white camera flashes.
-- **Audio Cue:** Orchestral music grows deeper and grander with low cellos and brass; car doors, muffled red-carpet murmur, rapid camera shutter flashes.
-- **Dialogue:** *(None)*
-- **Transition:** `CUT TO`
+- **Movement & Gestures:** Luxury sedans glide up to the glowing corporate plaza as executives and gala guests walk through the revolving doors beneath flashing press cameras while the camera tilts majestically upward along the towering glass facade of Nexus Global Holdings.
+- **Gemini Omni 1.2 Flash Prompt:** Use this image as the starting frame. Single unbroken 8-second vertical 9:16 architectural night shot: black luxury sedans pull along the entrance plaza as sharply dressed guests stream into the glowing lobby beneath rapid white camera flashes from photographers; the camera rises smoothly along the gleaming glass corporate tower bearing the metallic NEXUS GLOBAL HOLDINGS sign. Audio: deep swelling orchestral cellos, camera shutters, night city buzz. No dialogue.
+- **Transition:** CUT TO
 
-#### `S04-02` — Grand Event Hall Entrance (`Present` | `9s`)
+### `S04-02` — SCENE 4 — THE PRICE OF A NAME (9s · `present` · `infinitetalk_single`)
 - **Location:** INT. NEXUS GLOBAL HOLDINGS — GRAND EVENT HALL — NIGHT
-- **Camera:** Sweeping Steadicam gliding past candlelit VIP tables, waiters, and giant `NEXUS GLOBAL HOLDINGS` presentation screens (engineering, infrastructure, technology, international trade), tracking Tosin walking onto the lit stage to the microphone.
-- **Lighting & Palette:** Midnight navy architectural hall, warm gold chandelier accents, glowing cyan-and-gold LED backdrop, crisp white stage spotlight.
-- **Audio Cue:** Formal gala clinking glassware hushes under resonant PA announcement; thunderous applause; confident heels approaching the mic.
+- **Movement & Gestures:** Applause erupts across the candlelit gala tables as guests turn and clap; Madam Tosin Damilare strides confidently up to the illuminated glass podium, adjusts her stance with regal composure, and surveys the entire grand hall as stage spotlights frame her.
 - **Dialogue:**
-  - **PRESENTER:** "Ladies and gentlemen, please welcome the founder and chief executive of Nexus Global Holdings, Madam Tosin Damilare."
-- **Transition:** `CONTINUOUS CUT`
+  - **PRESENTER** (`PRESENTER`): *"Ladies and gentlemen, please welcome the founder and chief executive of Nexus Global Holdings, Madam Tosin Damilare."*
+- **Gemini Omni 1.2 Flash Prompt:** Use this image as the starting frame. Single unbroken 9-second vertical 9:16 gala stage shot: under warm gold spotlights and massive NEXUS GLOBAL HOLDINGS screens, Madam Tosin Damilare steps poised behind the glass podium microphone as the seated gala audience applauds enthusiastically, nodding slightly with serene executive confidence as she takes command of the room. Audio: resonant PA announcement and warm rising gala applause.
+- **Transition:** CONTINUOUS CUT
 
-#### `S04-03` — Building a Future (`Present` | `13s`)
+### `S04-03` — SCENE 4 — THE PRICE OF A NAME (13s · `present` · `infinitetalk_single`)
 - **Location:** INT. NEXUS GLOBAL HOLDINGS — GRAND EVENT HALL — NIGHT
-- **Camera:** Slow commanding cinematic push-in from medium shot to tight medium close-up on Tosin delivering her keynote address at the stage microphone.
-- **Lighting & Palette:** Sculpted warm-white key light and crisp silver rim light separating Tosin's black gown from rich navy-and-gold bokeh.
-- **Audio Cue:** Resonant stage microphone vocal with subtle grand-hall acoustics; hushed attention through her deliberate pause; surging applause and deep rising orchestral chords.
+- **Movement & Gestures:** Commanding the stage behind the glass podium, Madam Tosin sweeps her gaze across the hall, lifting one open hand in a measured authoritative gesture as she delivers her keynote speech, pausing deliberately before her defining final line as applause swells.
 - **Dialogue:**
-  - **TOSIN:** "Thank you."
-  - **TOSIN:** "When I first started building this company, I knew what I wanted. I wanted something that would outlive me. Something that would create opportunities, influence industries and become a name people could recognise across borders."
-  - **TOSIN:** "Today, we are not simply expanding a business. We are building a future."
-- **Transition:** `CUT TO`
+  - **TOSIN** (`TOSIN_stage`): *"Thank you."*
+  - **TOSIN** (`TOSIN_stage`): *"When I first started building this company, I knew what I wanted. I wanted something that would outlive me. Something that would create opportunities, influence industries and become a name people could recognise across borders."*
+  - **TOSIN** (`TOSIN_stage`): *"Today, we are not simply expanding a business. We are building a future."*
+- **Gemini Omni 1.2 Flash Prompt:** Use this image as the starting frame. Single unbroken 15-second vertical 9:16 keynote speech shot: Madam Tosin Damilare speaks directly into the podium microphone with calm unshakable charisma, sweeping her gaze across the audience, gesturing smoothly and deliberately with her hands to emphasize building an international legacy, pausing for dramatic weight before delivering her closing line as applause rises. Expressive facial animation, authoritative hand gestures, accurate lip-sync.
+- **Transition:** CUT TO
 
-#### `S04-04` — The Price of a Name (`Present` | `10s`)
+### `S04-04` — SCENE 4 — THE PRICE OF A NAME (10s · `present` · `infinitetalk_multi`)
 - **Location:** INT. NEXUS GLOBAL HOLDINGS — GRAND EVENT HALL — NIGHT
-- **Camera:** Smooth lateral glide across VIP faces (investors, executives, government officials — admiring and quietly observing), settling on Guest 1 leaning toward Guest 2 near the front, then cutting cleanly to a tight final close-up holding on Tosin's public smile and piercingly focused eyes before hard cut to black.
-- **Lighting & Palette:** Warm candlelit gold vs cool navy shadows at VIP tables; crisp high-contrast 85mm close-up eye-light catching the resolve in Tosin's gaze.
-- **Audio Cue:** Sustained applause dipping under front-row whisper; final deep orchestral piano chord and dark sustained strings cutting abruptly to silence on black.
+- **Movement & Gestures:** Two gala guests in the foreground lean close together, gesturing subtly toward the stage as they whisper impressed remarks; the shot settles back onto Madam Tosin on stage smiling graciously for the applauding crowd while her eyes narrow slightly with sharp, relentless focus -> CUT TO BLACK.
 - **Dialogue:**
-  - **GUEST 1:** "She’s come a long way."
-  - **GUEST 2:** "And she’s not finished."
-- **Transition:** `CUT TO BLACK`
+  - **GUEST 1** (`GUEST 1`): *"She’s come a long way."*
+  - **GUEST 2** (`GUEST 2`): *"And she’s not finished."*
+- **Gemini Omni 1.2 Flash Prompt:** Use this image as the starting frame. Single unbroken 10-second vertical 9:16 closing shot: in the foreground, two tuxedoed gala guests lean toward each other whispering softly with impressed nods toward the stage; focus tightens onto Madam Tosin standing tall at the podium, offering a poised public smile while her eyes remain intensely focused and calculating, ending on a sudden cut to black. Audio: hushed gala whispers, receding applause, deep resonant final cello note cutting sharply to silence.
+- **Transition:** CUT TO BLACK
