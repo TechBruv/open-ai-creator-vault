@@ -1,0 +1,443 @@
+{
+  "project_title": "Madam Snow — Scenes 2 to 4 (A Different World / The Woman They Call Madam Snow / The Price of a Name)",
+  "source_script": "test-run/script.txt",
+  "aspect_ratio": "9:16",
+  "target_resolution": "720x1280",
+  "fps": 24,
+  "total_shots": 14,
+  "total_duration_sec": 124,
+  "prompt_engineering_references": [
+    "Wan-Video/Wan2.2",
+    "deepbeepmeep/WanGP",
+    "Lightricks/LTX-2",
+    "gnipbao/happywan-45s-prompt-skill",
+    "SuncNoob/happywan-auteur"
+  ],
+  "character_bible": {
+    "tosin_present": {
+      "name": "Tosin Damilare (Madam Snow — Present)",
+      "age": "Late 30s to early 40s",
+      "ethnicity_and_aesthetic": "Nigerian woman, dark rich brown skin, high cheekbones, composed authoritative bearing, contemporary upscale Lagos/Abuja billionaire-executive aesthetic",
+      "hair_and_makeup": "Sleek sculpted low chignon bun with spotless edges, refined natural-glam makeup, subtle matte berry-neutral lip, poised dark eyes",
+      "wardrobe": "Immaculately tailored floor-length black architectural evening gown/column ensemble with structured satin lapels and subtle sculptural shoulders, understated diamond stud earrings, thin platinum wristwatch, structured black leather handbag",
+      "voice_and_manner": "Measured, calm, low-register Nigerian-English executive cadence; economical gestures; warmth tightly guarded beneath corporate composure"
+    },
+    "tosin_flashback": {
+      "name": "Tosin Damilare (Flashback — 3 to 4 Years Earlier)",
+      "age": "Mid 30s",
+      "ethnicity_and_aesthetic": "Same Nigerian woman, visibly softer and unguarded, warm genuine smile, bright relaxed eyes",
+      "hair_and_makeup": "Soft shoulder-length natural curls or loose low twist-out, bare natural glowing skin with minimal makeup",
+      "wardrobe": "Kitchen flashback (3 yrs ago): warm cream cotton shirt under a soft mustard-ochre linen apron lightly dusted with flour. Living room flashback (4 yrs ago): soft dusty-rose breathable cotton house dress",
+      "voice_and_manner": "Playful, lyrical, deeply affectionate maternal warmth"
+    },
+    "amii_present": {
+      "name": "Amii Damilare (Present — Age 12)",
+      "age": "12 years old",
+      "ethnicity_and_aesthetic": "Nigerian pre-teen boy, warm deep brown skin, expressive thoughtful eyes, naturally matured features echoing both Tosin and Gorge",
+      "hair_and_makeup": "Neatly shaped, well-moisturized short black curly fade",
+      "wardrobe": "Crisp tailored private-academy attire — deep navy knit polo or blazer over white collared shirt, charcoal tailored trousers, polished loafers, structured dark leather-trimmed school backpack slung over one shoulder",
+      "voice_and_manner": "Polite, softly spoken, observant, quietly missing his mother's closeness"
+    },
+    "amii_flashback": {
+      "name": "Amii Damilare (Flashback — Age 8 to 9)",
+      "age": "8 to 9 years old",
+      "ethnicity_and_aesthetic": "Same Nigerian boy, younger rounder cheeks, bright energetic smile, carefree innocence",
+      "hair_and_makeup": "Soft bouncy natural tight curls",
+      "wardrobe": "Kitchen flashback (age 9): casual striped cotton t-shirt with white flour smeared playfully across his cheek and nose. Living room flashback (age 8): soft sky-blue cotton home t-shirt and comfortable shorts",
+      "voice_and_manner": "Bright, eager, affectionate child's voice"
+    },
+    "gorge": {
+      "name": "Gorge Damilare (Flashback — 3 Years Earlier)",
+      "age": "Late 30s",
+      "ethnicity_and_aesthetic": "Warm, handsome Nigerian man, rich brown skin, neatly trimmed short beard and close-cropped hair, gentle crinkled laugh lines around his eyes",
+      "wardrobe": "Relaxed light-blue rolled-sleeve cotton button-down shirt and dark casual trousers",
+      "voice_and_manner": "Warm baritone, playful, reassuring family presence"
+    },
+    "housekeeper": {
+      "name": "Damilare Residence Housekeeper",
+      "age": "Mid 40s",
+      "ethnicity_and_aesthetic": "Poised Nigerian woman with neat braided bun",
+      "wardrobe": "Immaculate charcoal-grey domestic staff tunic with crisp white piping and dark trousers",
+      "voice_and_manner": "Deferential, softly spoken, formal household etiquette"
+    },
+    "assistant": {
+      "name": "Tosin's Executive Assistant",
+      "age": "Late 20s",
+      "ethnicity_and_aesthetic": "Sharp, attentive young Nigerian professional woman with sleek braided ponytail",
+      "wardrobe": "Tailored charcoal blazer over ivory silk blouse, slim tablet or clipboard, subtle earpiece",
+      "voice_and_manner": "Crisp, efficient, respectful corporate cadence"
+    },
+    "presenter": {
+      "name": "Gala Master of Ceremonies (Voice / Stage Intro)",
+      "age": "40s",
+      "ethnicity_and_aesthetic": "Polished Nigerian corporate announcer (primarily heard over grand hall PA system)",
+      "wardrobe": "Classic black tuxedo (if glimpsed in wide gala shot)",
+      "voice_and_manner": "Resonant, dignified broadcast baritone with light ballroom PA reverberation"
+    },
+    "gala_guests": {
+      "name": "Nexus Global Holdings Gala Audience (Guest 1, Guest 2 & VIPs)",
+      "age": "30s to 60s",
+      "ethnicity_and_aesthetic": "Diverse affluent crowd of Nigerian and international executives, investors, and senior government dignitaries",
+      "wardrobe": "Bespoke tuxedos, sharp tailored dark suits, opulent contemporary Nigerian formal evening wear (structured agbada, silk evening gowns, subtle gold and pearl jewelry)",
+      "guest_1_and_2": "Guest 1: Distinguished Nigerian male investor in his 50s in a midnight-blue bespoke tuxedo with silver-flecked temples. Guest 2: Sharp female corporate executive in her 40s in an emerald silk evening gown seated beside him near the front table"
+    }
+  },
+  "visual_style_guide": {
+    "present_timeline": {
+      "aesthetic": "Architectural luxury prestige drama inspired by contemporary upscale Lagos (Ikoyi / Banana Island / Victoria Island) and international corporate cinema",
+      "color_palette": "Cool alabaster marble, obsidian black, brushed champagne brass, slate twilight blue, deep navy night shadows, crisp specular reflections",
+      "lighting": "Controlled architectural practicals, chandelier edge highlights, soft diffused cool twilight key light, dramatic high-contrast night rim lighting on stage",
+      "camera_language": "Disciplined, smooth, composed motion — sweeping aerial drones, controlled Steadicam tracks, poised tripod compositions, deliberate slow push-ins; crisp 35mm anamorphic depth of field",
+      "texture": "Ultra-clean 4K digital cinema look, subtle film grain, glass and marble reflections"
+    },
+    "flashback_timeline": {
+      "aesthetic": "Intimate domestic memory — modest, lived-in, warm contemporary Nigerian middle-class family home",
+      "color_palette": "Golden amber sunlight, warm terracotta, honey ochre, soft cream linen, muted sage and dusty rose",
+      "lighting": "Soft natural window sunlight streaming through sheer curtains, warm golden-hour rim glow, gentle lifted shadows and lower contrast",
+      "camera_language": "Gentle handheld intimacy, subtle breathing movement, shallow 50mm portrait lenses, close human proximity",
+      "texture": "Organic 35mm filmic softness, subtle halation on sunlit highlights, tactile dust motes and flour particles in air"
+    },
+    "audio_design": {
+      "score_arc": "Opens with slow orchestral gentle strings and deep contemplative piano notes in Elara Heights; softens into warm sparse acoustic piano during flashbacks; returns cooler and restrained in the mansion; deepens with low cellos, dark brass undertones, and measured tension at Nexus Global Holdings before a single resonant final chord cuts to silence on black",
+      "ambience_and_foley": "Clear spatial contrast between quiet echoing marble grandeur, lively warm domestic intimacy, and grand corporate gala acoustics"
+    },
+    "global_negative_guardrails": "No subtitles, no burned-in captions, no watermarks, no UI overlays, no distorted hands or extra fingers, no warped faces, no sudden wardrobe changes, no conflicting camera moves; preserve exact diegetic signage only where scripted (NEXUS GLOBAL HOLDINGS)"
+  },
+  "shots": [
+    {
+      "shot_id": "S02-01",
+      "scene": "SCENE 2 — A DIFFERENT WORLD",
+      "timeline": "present",
+      "duration_sec": 8,
+      "location": "EXT. ELARA HEIGHTS — DAMILARE RESIDENCE — EVENING (6:35 PM)",
+      "camera_movement": "Wide aerial drone glide descending smoothly across Elara Heights toward the Damilare mansion entrance",
+      "lighting_palette": "Cool twilight blue-hour sky (6:35 PM) contrasted with warm architectural LED wall washes, glowing turquoise pool water, and sleek gate spotlights",
+      "keyframe_prompt": "Cinematic vertical 9:16 wide aerial establishing still at twilight blue hour (6:35 PM) over Elara Heights, an exclusive contemporary Nigerian luxury residential estate resembling Ikoyi and Banana Island, manicured palm-lined private roads and modern glass-and-limestone mansions stretching toward a distant glowing city skyline; centered in the midground stands the grand Damilare residence, an expansive contemporary architectural mansion with a monumental double-height entrance portico, sculpted landscaped gardens, illuminated infinity swimming pool, private multi-car glass garage, uniformed security personnel standing attentively beside the sleek perimeter gate, and three black luxury SUVs and sedans parked along the stone forecourt; cool twilight steel-blue atmosphere balanced by warm architectural uplighting, crisp 24mm anamorphic cinema lens, ultra-detailed photorealistic prestige drama cinematography, no text, no watermarks.",
+      "wan22_prompt": "Wide cinematic aerial drone shot at 6:35 PM twilight blue hour over Elara Heights, an upscale contemporary Nigerian luxury residential neighborhood of modern architectural mansions, private manicured roads, and lush gardens. The camera glides smoothly forward and gradually descends toward one monumental modern white-and-glass estate, the Damilare residence, revealing its grand portico entrance, landscaped courtyard, glowing swimming pool, private garage, attentive security guards stationed near the gate, and expensive black luxury sedans parked on the forecourt. Subtle ripples shimmer on the pool water and palms sway gently in the evening breeze. Cool twilight slate-blue sky contrasted with warm architectural facade lighting, crisp 35mm prestige film look, single steady aerial approach, no subtitles, no watermarks.",
+      "ltx2_prompt": "At 6:35 PM twilight, a wide aerial cinema camera glides smoothly over Elara Heights, an opulent contemporary Nigerian residential district of sleek modern mansions, private landscaped roads, and illuminated gardens, descending steadily toward the grand Damilare residence with its monumental glass-and-stone architecture, glowing turquoise swimming pool, private garage, uniformed security personnel by the gate, and parked black luxury SUVs. Gentle evening breeze stirs the palm fronds as soft warm facade lights reflect across polished stone. Audio: A slow, melancholic orchestral composition begins with gentle sustained strings and deep, deliberate piano notes layered over distant twilight city hum and faint evening breeze; no dialogue.",
+      "dialogue": [],
+      "audio_cue": "Slow orchestral composition begins: gentle strings, deep piano notes, and distant evening city ambience.",
+      "transition": "CUT TO"
+    },
+    {
+      "shot_id": "S02-02",
+      "scene": "SCENE 2 — A DIFFERENT WORLD",
+      "timeline": "present",
+      "duration_sec": 7,
+      "location": "INT. DAMILARE RESIDENCE — MAIN HALL — EVENING",
+      "camera_movement": "Smooth slow Steadicam push-in across the marble foyer landing in a close-up on the framed family photograph on a side table",
+      "lighting_palette": "Cool polished white-and-grey marble reflections, warm crystal chandelier gleam overhead, deep architectural evening shadows along the grand staircase",
+      "keyframe_prompt": "Cinematic vertical 9:16 interior wide-to-medium prestige drama still of the Damilare Residence grand main hall at evening, soaring double-height foyer with mirror-polished white-veined marble floors beneath a cascading modern crystal chandelier, curated large contemporary African fine-art paintings on architectural wall panels, sweeping curved marble-and-glass staircase leading upstairs; in the midground a poised Nigerian housekeeper in a crisp charcoal uniform walks silently carrying a polished silver tray while another staff member arranges tall white orchids near the entrance; in the lower foreground on a sleek dark marble console table sits a slightly older brushed-brass framed photograph showing a joyful Nigerian mother, father, and young boy laughing outdoors; cool immaculate luxury atmosphere tinged with quiet emotional distance, 35mm anamorphic lens, photorealistic, no text, no watermarks.",
+      "wan22_prompt": "Smooth slow Steadicam tracking shot through the opulent, immaculate main hall of the Damilare mansion at evening beneath a glowing crystal chandelier reflecting on mirror-polished marble floors, expensive contemporary paintings lining tall walls and a grand staircase rising to the upper floor. A Nigerian housekeeper in a crisp charcoal uniform walks smoothly across the background carrying a silver tray while another employee delicately adjusts white flowers near the doorway. The camera glides steadily past the spotless foyer and pushes smoothly into a gentle close-up on a slightly older framed photograph resting on a dark marble side table, showing Tosin, Gorge, and young Amii laughing warmly outdoors. Cool architectural evening lighting, restrained luxury mood, single continuous glide, no subtitles, no watermarks.",
+      "ltx2_prompt": "Inside the soaring marble main hall of a contemporary Nigerian luxury mansion at evening, a large crystal chandelier illuminates polished veined marble floors, gallery paintings, and a sweeping staircase while a poised housekeeper in charcoal uniform walks silently past carrying a silver tray and a second staff member arranges white orchids near the entrance. The camera glides smoothly forward across the spotless, hushed hall and settles into an intimate close-up on a slightly older framed family photograph on a marble console showing Tosin, Gorge, and a young Amii laughing together outdoors. Audio: Soft echoing footsteps on marble and a delicate distant clink of silverware as the slow orchestral strings gradually soften into a quiet, wistful solo piano melody; no dialogue.",
+      "dialogue": [],
+      "audio_cue": "Hushed marble footsteps, soft tray ambience; orchestral score gently softens into tender solo piano on the family photo.",
+      "transition": "MATCH DISSOLVE TO FLASHBACK (THREE YEARS EARLIER)"
+    },
+    {
+      "shot_id": "S02-03",
+      "scene": "SCENE 2 — FLASHBACK (THREE YEARS EARLIER)",
+      "timeline": "flashback",
+      "duration_sec": 10,
+      "location": "INT. OLD DAMILARE FAMILY HOME — KITCHEN — MORNING",
+      "camera_movement": "Gentle handheld medium two-shot with subtle intimate breathing motion",
+      "lighting_palette": "Warm golden morning sunlight pouring through kitchen window, sunlit dust and floating flour particles, amber-cream domestic palette, soft lifted film contrast",
+      "keyframe_prompt": "Cinematic vertical 9:16 warm golden-morning flashback still inside a cozy, modest contemporary Nigerian family kitchen bathed in bright diagonal window sunlight; younger mid-30s Nigerian mother Tosin with soft natural curly hair and a warm mustard-ochre linen apron over a cream shirt laughs joyfully while gently dabbing a folded cotton towel at the cheek of her smiling 9-year-old son Amii, who has soft tight curls, a striped cotton t-shirt, and playful smudges of white baking flour across his cheek and nose; mixing bowl, wooden spoon, and light dusting of flour on a warm wooden countertop, tiny flour motes glowing in sunlit air, intimate 50mm film lens, Kodak warm amber grade, soft organic halation, no text, no watermarks.",
+      "wan22_prompt": "Gentle handheld medium shot in a warm sunlit modest Nigerian family kitchen on a bright morning three years earlier. Nine-year-old Amii in a striped t-shirt with white baking flour smeared playfully on his cheek stands beside his younger mother Tosin, wearing soft natural curls and a mustard linen apron. Tosin laughs warmly as she gently wipes his flour-dusted cheek with a soft kitchen cloth while Amii grins proudly and giggles back, tiny specks of flour drifting through golden morning window sunbeams. Warm amber film palette, soft natural contrast, intimate handheld camera motion, authentic joyful expressions, no subtitles, no watermarks.",
+      "ltx2_prompt": "In a sunlit, cozy modest Nigerian family kitchen on a bright golden morning, a gentle handheld camera frames nine-year-old Amii in a striped t-shirt with white flour smeared across his cheek standing beside his smiling younger mother Tosin in soft natural curls and a mustard apron. Tosin laughs affectionately as she gently dabs his face with a kitchen towel, flour motes catching warm sunbeams from the window. Audio: Warm morning kitchen ambience and gentle acoustic piano underscore beneath natural affectionate voices — Tosin laughs softly and says, 'Look at you. What have you done to yourself?' Amii beams eagerly and replies, 'I was helping!' Tosin chuckles warmly and teases, 'Helping me or making more work for me?' Amii bursts into bright, carefree child laughter.",
+      "dialogue": [
+        {
+          "speaker": "TOSIN",
+          "line": "Look at you. What have you done to yourself?"
+        },
+        {
+          "speaker": "AMII",
+          "line": "I was helping!"
+        },
+        {
+          "speaker": "TOSIN",
+          "line": "Helping me or making more work for me?"
+        }
+      ],
+      "audio_cue": "Warm morning birdsong outside, soft cloth rustle, light acoustic piano memory motif, genuine joyful laughter.",
+      "transition": "CONTINUOUS CUT"
+    },
+    {
+      "shot_id": "S02-04",
+      "scene": "SCENE 2 — FLASHBACK (THREE YEARS EARLIER)",
+      "timeline": "flashback",
+      "duration_sec": 9,
+      "location": "INT. OLD DAMILARE FAMILY HOME — KITCHEN — MORNING",
+      "camera_movement": "Warm handheld slight pan from Amii and Tosin to welcome Gorge entering the doorway, holding on all three laughing together",
+      "lighting_palette": "Luminous honey-gold morning backlight through kitchen window, warm earthy wood tones, soft shallow depth of field",
+      "keyframe_prompt": "Cinematic vertical 9:16 warm sunlit flashback medium-wide still inside the cozy modest Nigerian family kitchen; handsome late-30s Nigerian father Gorge with a neatly trimmed beard and rolled-sleeve light-blue cotton shirt steps smiling into the kitchen doorway while 9-year-old Amii with flour on his cheek turns excitedly toward him pointing at his own face, and younger Tosin in her mustard apron laughs warmly beside the wooden counter; golden morning sunbeams fill the modest kitchen with genuine warmth and closeness, 50mm vintage film look, warm golden amber color palette, organic film grain, no text, no watermarks.",
+      "wan22_prompt": "Gentle handheld medium-wide shot inside the sunlit modest Nigerian family kitchen. Warm handsome father Gorge in a relaxed light-blue rolled-sleeve shirt walks smiling through the kitchen doorway. Nine-year-old Amii with white flour on his cheek turns enthusiastically toward his father with a bright grin, showing off his face while younger Tosin in a mustard apron laughs fondly beside him. Gorge smiles admiringly at the flour on his son's cheek and all three share heartfelt, lively laughter bathed in golden morning window light. Warm nostalgic 35mm film aesthetic, single gentle handheld pan, no subtitles, no watermarks.",
+      "ltx2_prompt": "Inside the golden-lit modest Nigerian family kitchen, the warm handheld camera pans gently as Gorge, a smiling Nigerian father in a light-blue rolled-sleeve shirt, enters the doorway. Nine-year-old Amii with flour across his cheek spins excitedly toward him as younger Tosin watches with glowing warmth; Gorge inspects the flour on his son's face with mock solemnity before all three erupt into joyous family laughter. Audio: Warm sunlit domestic room tone and gentle strings rising softly — Gorge says with playful warmth, 'I think we have a little chef in the family.' Amii calls out brightly, 'Dad, look!' Gorge chuckles affectionately and replies, 'Very professional.' All three laugh together happily as the sound gently fades back into the present.",
+      "dialogue": [
+        {
+          "speaker": "GORGE",
+          "line": "I think we have a little chef in the family."
+        },
+        {
+          "speaker": "AMII",
+          "line": "Dad, look!"
+        },
+        {
+          "speaker": "GORGE",
+          "line": "Very professional."
+        }
+      ],
+      "audio_cue": "Warm overlapping family laughter, subtle morning ambience, gentle nostalgic strings fading cleanly into the present.",
+      "transition": "CUT BACK TO PRESENT"
+    },
+    {
+      "shot_id": "S02-05",
+      "scene": "SCENE 2 — A DIFFERENT WORLD",
+      "timeline": "present",
+      "duration_sec": 10,
+      "location": "INT. DAMILARE RESIDENCE — MAIN HALL — EVENING",
+      "camera_movement": "Starts locked on the framed family photograph in foreground, then smoothly racks focus and pans right to follow twelve-year-old Amii entering the grand foyer",
+      "lighting_palette": "Cool marble evening tones, crisp overhead chandelier sheen, restrained high-contrast architectural shadows",
+      "keyframe_prompt": "Cinematic vertical 9:16 prestige drama still inside the grand marble main hall of the Damilare mansion at evening; in the soft foreground edge sits the framed family photograph on the dark side table while sharp focus captures 12-year-old Nigerian boy Amii entering the spacious foyer — visibly matured, neat short curly fade, wearing a tailored dark navy private-school blazer over crisp white collared shirt, charcoal trousers, and a sleek dark leather-trimmed school backpack slung over one shoulder — greeted respectfully by the uniformed Nigerian housekeeper standing near the sweeping marble staircase; cool polished marble, warm chandelier reflections, quiet affluent solitude, 35mm anamorphic cinematography, no text, no watermarks.",
+      "wan22_prompt": "Cinematic shot beginning in sharp focus on the framed family photograph on the marble side table as the uniformed housekeeper walks gracefully past in the background, then smoothly racking focus and panning to twelve-year-old Amii entering the grand chandelier-lit marble hall of the Damilare mansion. Matured with a neat short curly fade, tailored upscale school attire, and a leather-trimmed school bag over one shoulder, Amii exchanges a polite quiet greeting with the housekeeper and glances hopefully upward toward the sweeping staircase. Cool marble evening lighting, composed dignified camera pan, no subtitles, no watermarks.",
+      "ltx2_prompt": "Returning to the cool evening silence of the Damilare mansion's grand marble foyer, the framed family photograph remains sharp in the foreground as the housekeeper walks past it, then focus pulls smoothly across the glossy hall as twelve-year-old Amii enters in neat curly hair, upscale tailored school clothes, and a school bag over one shoulder, looking up toward the marble staircase. Audio: Cool slow orchestral strings and deep piano notes gradually return over soft echoing footsteps on marble — the Housekeeper speaks politely, 'Good evening, young master.' Amii replies softly, 'Good evening.' Glancing toward the staircase, Amii asks quietly, 'Has Ma returned?' The Housekeeper answers with formal respect, 'Madam Snow is upstairs, sir.'",
+      "dialogue": [
+        {
+          "speaker": "HOUSEKEEPER",
+          "line": "Good evening, young master."
+        },
+        {
+          "speaker": "AMII",
+          "line": "Good evening."
+        },
+        {
+          "speaker": "AMII",
+          "line": "Has Ma returned?"
+        },
+        {
+          "speaker": "HOUSEKEEPER",
+          "line": "Madam Snow is upstairs, sir."
+        }
+      ],
+      "audio_cue": "Heavy front door closes softly; slow orchestral music gradually returns; measured formal voices echoing faintly in the large marble hall.",
+      "transition": "CONTINUOUS CUT"
+    },
+    {
+      "shot_id": "S02-06",
+      "scene": "SCENE 2 — A DIFFERENT WORLD",
+      "timeline": "present",
+      "duration_sec": 6,
+      "location": "INT. DAMILARE RESIDENCE — MAIN HALL — EVENING",
+      "camera_movement": "Slow lateral dolly tracking beside Amii as he pauses briefly by the side table, then holds as he walks up the grand staircase",
+      "lighting_palette": "Cool marble evening ambiance with a soft warm tungsten highlight catching Amii's face as he looks down at the photograph",
+      "keyframe_prompt": "Cinematic vertical 9:16 medium close-up still in the Damilare mansion foyer at evening; 12-year-old Nigerian boy Amii with a neat curly fade, tailored navy school attire, and school bag over one shoulder pauses beside the dark marble side table, looking down at the older framed family photograph with a quiet, tender half-smile, the sweeping marble staircase and glowing chandelier receding softly behind him; cool alabaster and charcoal tones with a delicate warm highlight across his cheek, shallow 50mm anamorphic depth of field, intimate bittersweet mood, no text, no watermarks.",
+      "wan22_prompt": "Slow lateral dolly medium shot inside the grand marble foyer at evening. Twelve-year-old Amii in neat curly hair, tailored navy school attire, and a school bag slung over one shoulder gives a quiet nod and walks smoothly toward the staircase. Passing the marble side table, he briefly stops and looks down at the framed family photograph; a gentle, small bittersweet smile forms on his face before he turns calmly and begins ascending the marble stairs. Cool evening architectural lighting with soft chandelier bokeh, single smooth lateral dolly, no subtitles, no watermarks.",
+      "ltx2_prompt": "In the quiet evening foyer, a slow lateral dolly tracks twelve-year-old Amii carrying his school bag over one shoulder as he nods quietly and walks toward the sweeping marble staircase. Passing the side table, he pauses for a beat, looks down at the older framed family photograph, lets a small tender smile touch his lips, and then turns to continue up the stairs. Audio: Gentle footsteps pausing on polished marble and resuming softly up the steps, underscored by a wistful, lingering cello and solo piano passage; no dialogue.",
+      "dialogue": [],
+      "audio_cue": "Soft footsteps pause by the table then ascend the stairs; poignant cello and soft piano chord bridge into Scene 3.",
+      "transition": "CUT TO"
+    },
+    {
+      "shot_id": "S03-01",
+      "scene": "SCENE 3 — THE WOMAN THEY CALL MADAM SNOW",
+      "timeline": "present",
+      "duration_sec": 10,
+      "location": "INT. DAMILARE RESIDENCE — TOSIN'S PRIVATE DRESSING ROOM — EVENING",
+      "camera_movement": "Slow composed dolly-in capturing both Tosin and her poised reflection in the illuminated vanity mirror",
+      "lighting_palette": "Crisp cool architectural vanity rim lighting, obsidian black fabrics, gleaming dark stone, brushed silver and champagne accents, rich deep shadows",
+      "keyframe_prompt": "Cinematic vertical 9:16 prestige drama still inside an opulent private dressing room at evening; striking late-30s Nigerian executive woman Tosin (Madam Snow) with sleek sculpted low chignon and poised regal features stands before a tall illuminated architectural vanity mirror wearing an impeccably tailored black evening gown with structured satin lapels and understated diamond studs; beside her on the dark marble console rests an open velvet-lined jewelry box and a sleek matte-black corporate dossier clearly embossed in crisp metallic silver lettering reading 'NEXUS GLOBAL HOLDINGS'; her attentive young Nigerian female assistant in a charcoal blazer makes a delicate final adjustment to Tosin's shoulder while Tosin glances down calmly at her smartphone; cool high-contrast luxury lighting, 40mm anamorphic cinema lens, photorealistic, no watermarks.",
+      "wan22_prompt": "Slow composed dolly-in shot inside an ultra-luxury private evening dressing room. Nigerian billionaire CEO Tosin, sophisticated in a sculpted low bun and an impeccably tailored black evening gown, stands tall before a grand illuminated mirror checking a message on her smartphone while her poised assistant in a charcoal blazer makes a precise final adjustment to her shoulder. On the dark marble vanity table lie an open velvet jewelry box and a black corporate folder embossed with metallic silver letters 'NEXUS GLOBAL HOLDINGS'. Tosin speaks calmly with quiet authority without losing composure. Cool architectural luxury lighting, crisp reflections, single steady dolly-in, no subtitles, no watermarks.",
+      "ltx2_prompt": "Inside a sleek, shadowy private dressing room at evening, a composed slow dolly glides toward Tosin standing before a large illuminated mirror in an immaculate tailored black evening outfit and sculpted chignon, an open jewelry box and a black folder embossed 'NEXUS GLOBAL HOLDINGS' resting on the marble console as her assistant adjusts her shoulder and Tosin checks her smartphone. Audio: Quiet luxury room tone, subtle silk fabric adjustment, and faint understated low strings — the Assistant speaks briskly and respectfully, 'Madam, your car is ready.' Tosin asks calmly without looking up, 'And the documents?' The Assistant replies immediately, 'Already sent to the office.' Tosin responds with cool authority, 'Good. Make sure the directors have the revised figures before the meeting.' The Assistant answers crisply, 'Yes, Madam.'",
+      "dialogue": [
+        {
+          "speaker": "ASSISTANT",
+          "line": "Madam, your car is ready."
+        },
+        {
+          "speaker": "TOSIN",
+          "line": "And the documents?"
+        },
+        {
+          "speaker": "ASSISTANT",
+          "line": "Already sent to the office."
+        },
+        {
+          "speaker": "TOSIN",
+          "line": "Good. Make sure the directors have the revised figures before the meeting."
+        },
+        {
+          "speaker": "ASSISTANT",
+          "line": "Yes, Madam."
+        }
+      ],
+      "audio_cue": "Quiet dressing-room ambience, soft fabric brush, faint smartphone tap, crisp controlled voices over minimalist tense strings.",
+      "transition": "CONTINUOUS CUT"
+    },
+    {
+      "shot_id": "S03-02",
+      "scene": "SCENE 3 — THE WOMAN THEY CALL MADAM SNOW",
+      "timeline": "present",
+      "duration_sec": 6,
+      "location": "INT. DAMILARE RESIDENCE — TOSIN'S PRIVATE DRESSING ROOM — EVENING",
+      "camera_movement": "Intimate slow push-in toward Tosin's reflection in the mirror, tilting slightly down as her hand lifts the small framed photograph",
+      "lighting_palette": "Cool sculpted vanity mirror light softening across Tosin's face as her guarded expression yields to quiet maternal longing",
+      "keyframe_prompt": "Cinematic vertical 9:16 intimate medium close-up still in the quiet luxury dressing room; Tosin (Madam Snow) in her tailored black evening gown and sculpted chignon stands alone facing her tall illuminated mirror, her authoritative mask briefly softening with quiet vulnerability as her slender hand gently lifts a small silver-framed photograph beside the mirror showing her cradling a young boy Amii; sleek open jewelry box softly blurred in the foreground, moody cool dark shadows and delicate silver edge lighting, 50mm anamorphic cinema lens, deeply emotive portrait, no text, no watermarks.",
+      "wan22_prompt": "Intimate slow push-in shot in the quiet private dressing room as the assistant steps respectfully out of frame. Alone before the illuminated mirror, Tosin in her tailored black evening gown looks at her own reflection; for a poignant moment her composed corporate expression softens. Her gaze shifts down to a small silver-framed photograph beside the mirror showing her holding young Amii, and she reaches out gently to pick it up with tender care. Cool sculpted evening lighting, delicate micro-expressions, single smooth slow push-in, no subtitles, no watermarks.",
+      "ltx2_prompt": "As the assistant steps quietly back out of frame, an intimate slow push-in holds on Tosin alone before her illuminated dressing mirror in her black evening gown. For a fleeting second, her cool executive armor softens; noticing a small framed photograph beside the mirror showing her holding a young Amii, she reaches down and lifts it gently in both hands. Audio: Soft retreating footsteps fade into near silence, followed by the delicate brush of fingertips on a silver frame and a single fragile, resonant piano note hanging in the air; no dialogue.",
+      "dialogue": [],
+      "audio_cue": "Retreating footsteps fade to silence; delicate silver frame lift; single fragile solo piano note initiates memory.",
+      "transition": "SOFT DISSOLVE TO FLASHBACK (FOUR YEARS EARLIER)"
+    },
+    {
+      "shot_id": "S03-03",
+      "scene": "SCENE 3 — FLASHBACK (FOUR YEARS EARLIER)",
+      "timeline": "flashback",
+      "duration_sec": 10,
+      "location": "INT. OLD DAMILARE FAMILY HOME — LIVING ROOM — AFTERNOON",
+      "camera_movement": "Gentle, intimate handheld close-medium shot resting beside the sunlit sofa with minimal tender sway",
+      "lighting_palette": "Warm golden late-afternoon sunlight filtering through sheer white curtains, soft dusty-rose and amber tones, dreamy lifted shadows, 35mm film softness",
+      "keyframe_prompt": "Cinematic vertical 9:16 warm golden-afternoon flashback still inside a modest cozy Nigerian living room with sunlit sheer curtains glowing softly behind a plush woven fabric sofa; younger mid-30s Nigerian mother Tosin with loose soft natural curls and a relaxed dusty-rose cotton dress sits peacefully on the sofa, gazing down with profound maternal tenderness as she gently strokes the soft tight curls of her 8-year-old son Amii in a sky-blue t-shirt, who lies curled beside her with his head resting safely in her lap and his eyes gently closing; warm honeyed afternoon sunbeams, soft organic film grain, 50mm shallow depth of field, intimate emotional warmth, no text, no watermarks.",
+      "wan22_prompt": "Intimate gentle handheld medium close-up inside a warm, modest Nigerian living room bathed in golden late-afternoon sunlight through sheer curtains four years earlier. Younger Tosin in soft natural curls and a comfortable dusty-rose cotton dress sits on a cozy fabric sofa while eight-year-old Amii in a sky-blue t-shirt lies beside her with his head resting peacefully on her lap. She runs her fingers softly through his curly hair with a gentle affectionate smile as Amii looks up sleepily and then peacefully closes his eyes. Warm golden amber film grade, tender unhurried motion, single quiet handheld framing, no subtitles, no watermarks.",
+      "ltx2_prompt": "Bathed in warm golden late-afternoon sunlight filtering through sheer curtains in a modest Nigerian living room, a tender handheld camera frames younger Tosin in a soft dusty-rose dress sitting on a cozy sofa while eight-year-old Amii lies beside her with his head resting on her lap. She strokes his soft curly hair gently; he looks up at her, then peacefully closes his eyes as she looks down at him with deep affection. Audio: Quiet sunlit afternoon room tone, gentle warm piano and lush muted strings — Amii asks softly and sleepily, 'Ma, are you going somewhere?' Tosin replies tenderly, 'Not yet, sweetheart.' Amii murmurs gently, 'Stay with me.' Tosin smiles softly and whispers, 'I’m right here.'",
+      "dialogue": [
+        {
+          "speaker": "AMII",
+          "line": "Ma, are you going somewhere?"
+        },
+        {
+          "speaker": "TOSIN",
+          "line": "Not yet, sweetheart."
+        },
+        {
+          "speaker": "AMII",
+          "line": "Stay with me."
+        },
+        {
+          "speaker": "TOSIN",
+          "line": "I’m right here."
+        }
+      ],
+      "audio_cue": "Warm afternoon quiet, soft breeze through curtains, intimate hushed voices, tender solo piano and warm sustained strings.",
+      "transition": "CUT BACK TO PRESENT"
+    },
+    {
+      "shot_id": "S03-04",
+      "scene": "SCENE 3 — THE WOMAN THEY CALL MADAM SNOW",
+      "timeline": "present",
+      "duration_sec": 8,
+      "location": "INT. DAMILARE RESIDENCE — TOSIN'S PRIVATE DRESSING ROOM — EVENING",
+      "camera_movement": "Steady medium shot with a subtle crisp tilt-up as Tosin puts the photo down, answers her phone, and steps decisively forward with her handbag",
+      "lighting_palette": "Cool high-contrast evening vanity lighting returning abruptly, cold screen glow across Tosin's jawline, sleek black-and-silver palette",
+      "keyframe_prompt": "Cinematic vertical 9:16 sharp medium still inside Tosin's sleek dark-marble dressing room at evening; Madam Snow in her structured black evening gown and immaculate low bun sets the small silver photograph back on the vanity and holds her modern black smartphone to her ear, her expression instantaneously transformed back into composed, steely executive focus, her other hand resting on a structured black leather designer handbag beside the 'NEXUS GLOBAL HOLDINGS' folder; cool dramatic evening lighting, crisp high contrast, 50mm anamorphic lens, photorealistic, no watermarks.",
+      "wan22_prompt": "Composed medium shot in the cool evening dressing room. Tosin gently sets the small framed photograph back onto the dark marble vanity table. Her smartphone lights up and vibrates beside the jewelry box; she glances at the screen as warmth instantly leaves her face, replaced by serious executive focus. She lifts the phone to her ear for a brief decisive exchange, taps to end the call, picks up her structured black leather handbag, and turns resolutely toward the door. Cool high-contrast luxury lighting, crisp decisive movement, no subtitles, no watermarks.",
+      "ltx2_prompt": "Back in the cool evening hush of her private dressing room, Tosin places the small photograph neatly back on the marble table. Her smartphone rings and illuminates beside her; glancing at the screen, her soft expression hardens instantaneously into poised authority. She answers crisply, ends the call, picks up her black leather handbag, and turns decisively to leave. Audio: Soft tap of frame on marble, crisp muted smartphone ringtone, subtle dark cello swell — Tosin answers briskly, 'Yes?' A filtered urgent Voice on Phone replies, 'Madam Snow, they’re waiting for you.' Tosin states calmly, 'I’ll be there shortly.' Ending the call with a crisp click of her handbag clasp, Tosin commands smoothly, 'Let’s go.'",
+      "dialogue": [
+        {
+          "speaker": "TOSIN",
+          "line": "Yes?"
+        },
+        {
+          "speaker": "VOICE ON PHONE",
+          "line": "Madam Snow, they’re waiting for you."
+        },
+        {
+          "speaker": "TOSIN",
+          "line": "I’ll be there shortly."
+        },
+        {
+          "speaker": "TOSIN",
+          "line": "Let’s go."
+        }
+      ],
+      "audio_cue": "Soft photo set down, crisp smartphone ring/vibration, filtered phone voice, handbag clasp click, deeper orchestral strings swelling into Scene 4.",
+      "transition": "CUT TO"
+    },
+    {
+      "shot_id": "S04-01",
+      "scene": "SCENE 4 — THE PRICE OF A NAME",
+      "timeline": "present",
+      "duration_sec": 8,
+      "location": "EXT. NEXUS GLOBAL HOLDINGS — CORPORATE HEADQUARTERS — NIGHT",
+      "camera_movement": "Slow majestic crane/tilt rising steadily from the bustling illuminated valet entrance up the gleaming glass corporate tower",
+      "lighting_palette": "Deep cobalt night sky, gleaming metallic steel and glass reflections, warm golden lobby spill, bright white photographer camera flashes, vibrant metropolitan skyline lights",
+      "keyframe_prompt": "Cinematic vertical 9:16 low-angle architectural night still of a monumental contemporary glass-and-steel corporate headquarters skyscraper rising above a modern West African metropolitan skyline (Victoria Island / Eko Atlantic Lagos inspired); above the grand illuminated stone-and-glass entrance plaza shines a large sculptural brushed-metallic architectural sign reading 'NEXUS GLOBAL HOLDINGS'; sleek black luxury sedans pull along the curving valet drive as sharply dressed Nigerian and international executives and gala guests stream into the glowing lobby while press photographers fire crisp camera flashes; deep midnight blue sky, dazzling glass city reflections, 24mm anamorphic prestige cinema cinematography, no watermarks.",
+      "wan22_prompt": "Majestic night establishing shot starting at the bustling grand entrance of a towering glass corporate skyscraper where a large illuminated brushed-metallic sign clearly reads 'NEXUS GLOBAL HOLDINGS'. Luxury black vehicles glide up to the red-carpeted forecourt as formally dressed executives, employees, and invited VIP guests enter while press photographers capture rapid bursts of bright camera flashes. The camera tilts and rises smoothly up the gleaming glass exterior reflecting glittering city lights against the deep night sky. Deep dramatic night contrast, single continuous upward crane tilt, no subtitles, no watermarks.",
+      "ltx2_prompt": "At night, a majestic camera begins at the illuminated entrance plaza of a soaring glass corporate tower bearing a large metallic sign reading 'NEXUS GLOBAL HOLDINGS', where black luxury sedans arrive, formally dressed executives and guests stream inside, and photographers' flashes sparkle, before rising slowly and grandly along the reflective glass skyscraper against the glowing city skyline. Audio: The orchestral score grows deeper and more commanding with resonant low cellos, subtle brass swells, and measured pulse layered over sleek luxury car doors closing, muffled red-carpet murmur, and crisp camera shutter flashes; no dialogue.",
+      "dialogue": [],
+      "audio_cue": "Orchestral music grows deeper and grander; luxury car doors, distant metropolitan night hum, muffled arrival murmur, rapid camera shutter flashes.",
+      "transition": "CUT TO"
+    },
+    {
+      "shot_id": "S04-02",
+      "scene": "SCENE 4 — THE PRICE OF A NAME",
+      "timeline": "present",
+      "duration_sec": 9,
+      "location": "INT. NEXUS GLOBAL HOLDINGS — GRAND EVENT HALL — NIGHT",
+      "camera_movement": "Sweeping Steadicam tracking shot gliding across the opulent corporate gala hall and following Tosin as she walks confidently onto the illuminated stage to the microphone",
+      "lighting_palette": "Deep architectural midnight navy, warm gold-and-amber chandelier accents, crisp white stage spotlighting, glowing cyan-and-gold wide LED presentation screens",
+      "keyframe_prompt": "Cinematic vertical 9:16 grand wide interior still of the Nexus Global Holdings corporate gala inside an opulent contemporary event hall at night; hundreds of affluent Nigerian and international executives, investors, and government dignitaries seated at sleek candlelit banquet tables with waiters gliding gracefully between aisles; massive curved stage LED screens display a geometric gold-and-white 'NEXUS GLOBAL HOLDINGS' emblem alongside clean architectural graphics of engineering, infrastructure, technology, and global trade; bathed in a crisp warm-white spotlight, composed Madam Tosin Damilare in her tailored black evening gown strides with regal authority across the glossy stage toward a sleek podium microphone as the audience applauds; prestige corporate thriller cinematography, 28mm anamorphic lens, no watermarks.",
+      "wan22_prompt": "Sweeping cinematic Steadicam shot across a grand, packed corporate gala hall at night filled with formally dressed business executives, investors, and government dignitaries at candlelit tables, waiters moving smoothly along the edges, and giant stage LED screens glowing with the geometric 'NEXUS GLOBAL HOLDINGS' emblem and subtle architectural visuals of engineering, infrastructure, and global trade. The camera tracks effortlessly toward the illuminated stage as Tosin in her tailored black evening gown walks confidently into the spotlight, composed and authoritative, approaching the sleek podium microphone while the audience erupts in warm applause. Rich navy-and-gold gala lighting, single fluid Steadicam move, no subtitles, no watermarks.",
+      "ltx2_prompt": "Inside the cavernous, opulent Grand Event Hall of Nexus Global Holdings at night, a fluid Steadicam glides past candlelit tables of sharply dressed executives, investors, and government representatives, gliding waiters, and giant screens displaying the Nexus Global Holdings emblem alongside sleek visuals of engineering, infrastructure, technology, and international trade, following Tosin in her tailored black evening gown as she walks onto the illuminated stage with calm authority toward the microphone. Audio: Refined gala clinking glassware hushes as a resonant Presenter voice echoes over the hall sound system: 'Ladies and gentlemen, please welcome the founder and chief executive of Nexus Global Holdings, Madam Tosin Damilare.' Rich, sustained applause fills the grand hall as confident heels step up to the podium.",
+      "dialogue": [
+        {
+          "speaker": "PRESENTER",
+          "line": "Ladies and gentlemen, please welcome the founder and chief executive of Nexus Global Holdings, Madam Tosin Damilare."
+        }
+      ],
+      "audio_cue": "Formal gala chatter hushes; resonant PA announcement with subtle hall reverb; thunderous warm applause as orchestral strings crest then dip.",
+      "transition": "CONTINUOUS CUT"
+    },
+    {
+      "shot_id": "S04-03",
+      "scene": "SCENE 4 — THE PRICE OF A NAME",
+      "timeline": "present",
+      "duration_sec": 13,
+      "location": "INT. NEXUS GLOBAL HOLDINGS — GRAND EVENT HALL — NIGHT",
+      "camera_movement": "Slow, commanding cinematic push-in from medium shot to tight medium close-up on Tosin at the stage microphone",
+      "lighting_palette": "Sculpted soft key light on Tosin's face, crisp silver-white stage rim light separating her black gown from deep midnight-navy and gold bokeh of the gala hall",
+      "keyframe_prompt": "Cinematic vertical 9:16 medium close-up still of Madam Tosin Damilare commanding the illuminated stage of the Nexus Global Holdings Grand Event Hall at night; wearing her tailored black evening gown with structured satin lapels, diamond studs, and sleek low chignon, she stands poised behind a sleek black podium microphone, surveying the prestigious audience with calm unshakable authority; behind her, softly blurred deep midnight-navy and warm gold gala lights and the subtle 'NEXUS GLOBAL HOLDINGS' emblem shimmer in rich anamorphic bokeh; sculpted studio key and silver rim lighting highlighting her composed strength, 50mm anamorphic cinema lens, photorealistic, no watermarks.",
+      "wan22_prompt": "Slow commanding cinematic push-in on Nigerian CEO Tosin standing at the sleek stage microphone inside the grand corporate gala hall at night. Dressed in her impeccably tailored black evening gown and sculpted low bun, she surveys the attentive crowd with calm confidence, delivers her keynote address with measured poise, pauses deliberately for weight, and speaks her closing declaration as the room responds with strong applause. Sculpted dramatic spotlighting, rich navy-and-gold bokeh behind her, subtle confident facial micro-expressions, single smooth slow push-in, no subtitles, no watermarks.",
+      "ltx2_prompt": "At the illuminated stage microphone inside the packed Nexus Global Holdings gala hall at night, the camera performs a slow, commanding push-in on Madam Tosin Damilare in her tailored black evening gown and sleek low bun as she scans the prestigious audience with quiet authority, delivers her keynote with deliberate poise, pauses meaningfully, and finishes to swelling applause. Audio: Crisp stage microphone acoustics over a hushed hall and deep understated orchestral chords — Tosin speaks with calm, resonant authority: 'Thank you.' Scanning the room, she continues steadily, 'When I first started building this company, I knew what I wanted. I wanted something that would outlive me. Something that would create opportunities, influence industries and become a name people could recognise across borders.' After a poised silent pause, she declares firmly, 'Today, we are not simply expanding a business. We are building a future.' Warm, rolling applause erupts across the hall.",
+      "dialogue": [
+        {
+          "speaker": "TOSIN",
+          "line": "Thank you."
+        },
+        {
+          "speaker": "TOSIN",
+          "line": "When I first started building this company, I knew what I wanted. I wanted something that would outlive me. Something that would create opportunities, influence industries and become a name people could recognise across borders."
+        },
+        {
+          "speaker": "TOSIN",
+          "line": "Today, we are not simply expanding a business. We are building a future."
+        }
+      ],
+      "audio_cue": "Resonant amplified voice with subtle grand-hall acoustics; attentive silence during deliberate pause; surging applause and deep orchestral strings swelling beneath.",
+      "transition": "CUT TO"
+    },
+    {
+      "shot_id": "S04-04",
+      "scene": "SCENE 4 — THE PRICE OF A NAME",
+      "timeline": "present",
+      "duration_sec": 10,
+      "location": "INT. NEXUS GLOBAL HOLDINGS — GRAND EVENT HALL — NIGHT",
+      "camera_movement": "Smooth lateral glide across attentive VIP audience faces settling on Guest 1 and Guest 2 near the front, cutting cleanly to a tight final close-up holding on Tosin's composed smile and razor-focused eyes",
+      "lighting_palette": "Warm candlelit gold and cool blue-navy shadows across the VIP tables; final crisp high-contrast close-up key light catching the steel behind Tosin's eyes before cutting to pure black",
+      "keyframe_prompt": "Cinematic vertical 9:16 tight final close-up prestige drama still of Madam Tosin Damilare on the Nexus Global Holdings gala stage at night; wearing her tailored black evening outfit, diamond studs, and sleek chignon, she offers a graceful, controlled public smile toward the applauding hall, yet her dark eyes remain piercingly focused, resolute, and quietly guarded; rich deep midnight-navy and warm golden out-of-focus chandelier bokeh behind her, sculpted directional rim and eye-light catching a sharp glint in her gaze, 85mm anamorphic cinema lens, hauntingly powerful closing frame, no text, no watermarks.",
+      "wan22_prompt": "Two-beat closing sequence in the grand gala hall at night: first a smooth lateral glide across applauding investors, executives, and government officials — some admiring, others watching with quiet calculation — settling on a distinguished Nigerian male guest in a midnight-blue tuxedo leaning slightly to whisper to a sharp female executive beside him; then cutting cleanly to a tight close-up of Tosin on stage offering a polished, gracious smile for the applauding audience while her dark eyes remain intensely focused and unyielding as the frame holds before cutting sharply to black. Deep dramatic navy-and-gold gala lighting, crisp 85mm close-up clarity, no subtitles, no watermarks.",
+      "ltx2_prompt": "Inside the applauding Nexus Global Holdings gala hall at night, the camera glides smoothly across the faces of investors, executives, and government officials — some smiling in admiration, others observing in guarded silence — settling on a distinguished male guest near the front table leaning subtly toward a female executive beside him, before cutting back to a tight close-up of Tosin on stage smiling graciously for the room while her eyes remain razor-focused and resolute, holding for a powerful beat before cutting cleanly to black. Audio: Sustained hall applause softens slightly in the foreground as Guest 1 murmurs admiringly, 'She’s come a long way.' Guest 2 replies quietly with knowing respect, 'And she’s not finished.' A final deep orchestral piano chord and dark sustained strings resonate over Tosin's gaze, cutting abruptly to silence on black.",
+      "dialogue": [
+        {
+          "speaker": "GUEST 1",
+          "line": "She’s come a long way."
+        },
+        {
+          "speaker": "GUEST 2",
+          "line": "And she’s not finished."
+        }
+      ],
+      "audio_cue": "Sustained applause dipping for intimate front-table exchange; final dark resonant piano chord and low strings cutting abruptly to silence on black.",
+      "transition": "CUT TO BLACK"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+[Script Info]
+Title: Madam Snow (Scenes 2-4) — AI Test Run Animatic
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Dialogue,DejaVu Sans,32,&H00F8F8F8,&H000000FF,&H00121216,&H88080A10,0,0,0,0,100,100,0.3,0,1,2.4,1.2,2,48,48,165,1
+Style: SceneBadge,DejaVu Sans,20,&H00E8D5A8,&H000000FF,&H000A0C12,&H90080A10,1,0,0,0,100,100,1.4,0,3,6.0,0,8,32,32,85,1
+Style: TitleMain,DejaVu Serif,54,&H00F4E6C8,&H000000FF,&H00080A10,&H00000000,1,0,0,0,100,100,4.0,0,1,1.5,2.0,5,40,40,30,1
+Style: TitleSub,DejaVu Sans,20,&H00C8D0DC,&H000000FF,&H00080A10,&H00000000,0,0,0,0,100,100,2.0,0,1,1.0,1.0,5,40,40,30,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.20,0:00:02.35,TitleMain,,0,0,0,,{\fad(500,450)\pos(360,575)}MADAM SNOW
+Dialogue: 1,0:00:00.50,0:00:02.35,TitleSub,,0,0,0,,{\fad(500,450)\pos(360,655)}SCENES 2–4  ·  9:16 VERTICAL TEST RUN
+Dialogue: 1,0:00:02.75,0:00:06.50,SceneBadge,,0,0,0,,{\fad(350,450)}SCENE 2 — A DIFFERENT WORLD\NELARA HEIGHTS · 6:35 PM
+Dialogue: 1,0:00:17.75,0:00:21.50,SceneBadge,,0,0,0,,{\fad(350,450)}FLASHBACK — THREE YEARS EARLIER\NOLD DAMILARE KITCHEN
+Dialogue: 1,0:00:38.29,0:00:42.04,SceneBadge,,0,0,0,,{\fad(350,450)}PRESENT — DAMILARE RESIDENCE\NMAIN HALL
+Dialogue: 1,0:00:56.58,0:01:00.33,SceneBadge,,0,0,0,,{\fad(350,450)}SCENE 3 — THE WOMAN THEY CALL\NMADAM SNOW
+Dialogue: 1,0:01:21.08,0:01:24.83,SceneBadge,,0,0,0,,{\fad(350,450)}FLASHBACK — FOUR YEARS EARLIER\NOLD FAMILY LIVING ROOM
+Dialogue: 1,0:01:32.92,0:01:36.67,SceneBadge,,0,0,0,,{\fad(350,450)}PRESENT — TOSIN'S DRESSING ROOM
+Dialogue: 1,0:01:44.08,0:01:47.83,SceneBadge,,0,0,0,,{\fad(350,450)}SCENE 4 — THE PRICE OF A NAME\NNEXUS GLOBAL HOLDINGS
+Dialogue: 1,0:01:52.08,0:01:55.83,SceneBadge,,0,0,0,,{\fad(350,450)}GRAND EVENT HALL — NIGHT
+Dialogue: 2,0:00:18.05,0:00:22.28,Dialogue,,0,0,0,,{\fad(120,140)}{\c&H00E8C98A&\b1}TOSIN:{\b0\c&H00F8F8F8&} Look at you. What have you done to yourself?
+Dialogue: 2,0:00:22.55,0:00:24.52,Dialogue,,0,0,0,,{\fad(120,140)}{\c&H00E8C98A&\b1}AMII:{\b0\c&H00F8F8F8&} I was helping!
+Dialogue: 2,0:00:24.79,0:00:27.81,Dialogue,,0,0,0,,{\fad(120,140)}{\c&H00E8C98A&\b1}TOSIN:{\b0\c&H00F8F8F8&} Helping me or making more work for me?
+Dialogue: 2,0:00:29.38,0:00:32.48,Dialogue,,0,0,0,,{\fad(120,140)}{\c&H00E8C98A&\b1}GORGE:{\b0\c&H00F8F8F8&} I think we have a little chef in the family.
+Dialogue: 2,0:00:32.75,0:00:34.73,Dialogue,,0,0,0,,{\fad(120,140)}{\c&H00E8C98A&\b1}AMII:{\b0\c&H00F8F8F8&} Dad, look!
+Dialogue: 2,0:00:35.00,0:00:37.02,Dialogue,,0,0,0,,{\fad(120,140)}{\c&H00E8C98A&\b1}GORGE:{\b0\c&H00F8F8F8&} Very professional.
+Dialogue: 2,0:00:38.59,0:00:41.44,Dialogue,,0,0,0,,{\fad(120,140)}{\c&H00E8C98A&\b1}HOUSEKEEPER:{\b0\c&H00F8F8F8&} Good evening, young master.
+Dialogue: 2,0:00:41.71,0:00:43.57,Dialogue,,0,0,0,,{\fad(120,140)}{\c&H00E8C98A&\b1}AMII:{\b0\c&H00F8F8F8&} Good evening.
+Dialogue: 2,0:00:43.84,0:00:45.74,Dialogue,,0,0,0,,{\fad(120,140)}{\c&H00E8C98A&\b1}AMII:{\b0\c&H00F8F8F8&} Has Ma returned?
+Dialogue: 2,0:00:46.01,0:00:49.31,Dialogue,,0,0,0,,{\fad(120,140)}{\c&H00E8C98A&\b1}HOUSEKEEPER:{\b0\c&H00F8F8F8&} Madam Snow is upstairs, sir.
+Dialogue: 2,0:00:56.88,0:00:59.71,Dialogue,,0,0,0,,{\fad(120,140)}{\c&H00E8C98A&\b1}ASSISTANT:{\b0\c&H00F8F8F8&} Madam, your car is ready.
+Dialogue: 2,0:00:59.98,0:01:02.16,Dialogue,,0,0,0,,{\fad(120,140)}{\c&H00E8C98A&\b1}TOSIN:{\b0\c&H00F8F8F8&} And the documents?
+Dialogue: 2,0:01:02.43,0:01:04.96,Dialogue,,0,0,0,,{\fad(120,140)}{\c&H00E8C98A&\b1}ASSISTANT:{\b0\c&H00F8F8F8&} Already sent to the office.
+Dialogue: 2,0:01:05.23,0:01:11.26,Dialogue,,0,0,0,,{\fad(120,140)}{\c&H00E8C98A&\b1}TOSIN:{\b0\c&H00F8F8F8&} Good. Make sure the directors have the revised figures before the meeting.
+Dialogue: 2,0:01:11.53,0:01:13.82,Dialogue,,0,0,0,,{\fad(120,140)}{\c&H00E8C98A&\b1}ASSISTANT:{\b0\c&H00F8F8F8&} Yes, Madam.
+Dialogue: 2,0:01:21.38,0:01:24.09,Dialogue,,0,0,0,,{\fad(120,140)}{\c&H00E8C98A&\b1}AMII:{\b0\c&H00F8F8F8&} Ma, are you going somewhere?
+Dialogue: 2,0:01:24.36,0:01:27.26,Dialogue,,0,0,0,,{\fad(120,140)}{\c&H00E8C98A&\b1}TOSIN:{\b0\c&H00F8F8F8&} Not yet, sweetheart.
+Dialogue: 2,0:01:27.53,0:01:29.50,Dialogue,,0,0,0,,{\fad(120,140)}{\c&H00E8C98A&\b1}AMII:{\b0\c&H00F8F8F8&} Stay with me.
+Dialogue: 2,0:01:29.77,0:01:31.64,Dialogue,,0,0,0,,{\fad(120,140)}{\c&H00E8C98A&\b1}TOSIN:{\b0\c&H00F8F8F8&} I’m right here.
+Dialogue: 2,0:01:33.22,0:01:35.11,Dialogue,,0,0,0,,{\fad(120,140)}{\c&H00E8C98A&\b1}TOSIN:{\b0\c&H00F8F8F8&} Yes?
+Dialogue: 2,0:01:35.38,0:01:38.28,Dialogue,,0,0,0,,{\fad(120,140)}{\c&H00E8C98A&\b1}VOICE ON PHONE:{\b0\c&H00F8F8F8&} Madam Snow, they’re waiting for you.
+Dialogue: 2,0:01:38.55,0:01:40.67,Dialogue,,0,0,0,,{\fad(120,140)}{\c&H00E8C98A&\b1}TOSIN:{\b0\c&H00F8F8F8&} I’ll be there shortly.
+Dialogue: 2,0:01:40.94,0:01:42.83,Dialogue,,0,0,0,,{\fad(120,140)}{\c&H00E8C98A&\b1}TOSIN:{\b0\c&H00F8F8F8&} Let’s go.
+Dialogue: 2,0:01:52.38,0:02:00.09,Dialogue,,0,0,0,,{\fad(120,140)}{\c&H00E8C98A&\b1}PRESENTER:{\b0\c&H00F8F8F8&} Ladies and gentlemen, please welcome the founder and chief executive of Nexus Global Holdings, Madam Tosin Damilare.
+Dialogue: 2,0:02:02.51,0:02:04.43,Dialogue,,0,0,0,,{\fad(120,140)}{\c&H00E8C98A&\b1}TOSIN:{\b0\c&H00F8F8F8&} Thank you.
+Dialogue: 2,0:02:04.70,0:02:20.78,Dialogue,,0,0,0,,{\fad(120,140)}{\c&H00E8C98A&\b1}TOSIN:{\b0\c&H00F8F8F8&} When I first started building this company, I knew what I wanted. I wanted something that would outlive me. Something that would create opportunities, influence industries and become a name people could recognise across borders.
+Dialogue: 2,0:02:21.50,0:02:27.96,Dialogue,,0,0,0,,{\fad(120,140)}{\c&H00E8C98A&\b1}TOSIN:{\b0\c&H00F8F8F8&} Today, we are not simply expanding a business. We are building a future.
+Dialogue: 2,0:02:30.38,0:02:32.55,Dialogue,,0,0,0,,{\fad(120,140)}{\c&H00E8C98A&\b1}GUEST 1:{\b0\c&H00F8F8F8&} She’s come a long way.
+Dialogue: 2,0:02:32.82,0:02:34.93,Dialogue,,0,0,0,,{\fad(120,140)}{\c&H00E8C98A&\b1}GUEST 2:{\b0\c&H00F8F8F8&} And she’s not finished.

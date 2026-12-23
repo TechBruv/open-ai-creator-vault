@@ -1,0 +1,105 @@
+{
+  "status": "PASS",
+  "storyboard_file": "/home/antigravity/open-ai-creator-vault/test-run/storyboard-and-prompts.json",
+  "project_title": "Madam Snow \u2014 Scenes 2 to 4 (A Different World / The Woman They Call Madam Snow / The Price of a Name)",
+  "shots_validated": 14,
+  "scenes_covered": [
+    "SCENE 2",
+    "SCENE 3",
+    "SCENE 4"
+  ],
+  "flashback_shots": 3,
+  "dialogue_lines": 29,
+  "speakers": [
+    "AMII",
+    "ASSISTANT",
+    "GORGE",
+    "GUEST 1",
+    "GUEST 2",
+    "HOUSEKEEPER",
+    "PRESENTER",
+    "TOSIN",
+    "VOICE ON PHONE"
+  ],
+  "keyframes_verified": [
+    {
+      "file": "frame_01_elara_heights.jpg",
+      "width": 756,
+      "height": 1344,
+      "aspect": 0.562,
+      "bytes": 484687
+    },
+    {
+      "file": "frame_02_marble_hall.jpg",
+      "width": 756,
+      "height": 1344,
+      "aspect": 0.562,
+      "bytes": 366283
+    },
+    {
+      "file": "frame_03_kitchen_flashback.jpg",
+      "width": 756,
+      "height": 1344,
+      "aspect": 0.562,
+      "bytes": 360366
+    },
+    {
+      "file": "frame_04_amii_arrives.jpg",
+      "width": 756,
+      "height": 1344,
+      "aspect": 0.562,
+      "bytes": 391605
+    },
+    {
+      "file": "frame_05_madam_snow_mirror.jpg",
+      "width": 756,
+      "height": 1344,
+      "aspect": 0.562,
+      "bytes": 315228
+    },
+    {
+      "file": "frame_06_sofa_flashback.jpg",
+      "width": 756,
+      "height": 1344,
+      "aspect": 0.562,
+      "bytes": 287233
+    },
+    {
+      "file": "frame_07_nexus_tower.jpg",
+      "width": 756,
+      "height": 1344,
+      "aspect": 0.562,
+      "bytes": 320822
+    },
+    {
+      "file": "frame_08_grand_stage.jpg",
+      "width": 756,
+      "height": 1344,
+      "aspect": 0.562,
+      "bytes": 202532
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "info": [
+    "S04-03: 50 spoken words in nominal 13s \u2014 animatic auto-expands duration to preserve natural pacing."
+  ],
+  "rendered_mp4": {
+    "file": "/home/antigravity/open-ai-creator-vault/test-run/run-test/madam_snow_test_run.mp4",
+    "size_bytes": 29788929,
+    "duration_sec": 161.58,
+    "video": {
+      "codec": "h264",
+      "width": 720,
+      "height": 1280,
+      "fps": "24/1"
+    },
+    "audio": {
+      "codec": "aac",
+      "sample_rate": 44100,
+      "channels": 2,
+      "mean_volume_db": -20.0,
+      "max_volume_db": -1.5
+    }
+  }
+}

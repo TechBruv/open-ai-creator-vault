@@ -15,6 +15,20 @@ Paid AI video credits (Google Flow, Higgsfield) and YouTube SaaS subscriptions (
 
 ---
 
+## 🎬 Featured 9:16 Vertical Test Run — *Madam Snow (Scenes 2–4)*
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TechBruv/open-ai-creator-vault/blob/main/test-run/run-test/colab_free_gpu_video_render.ipynb)
+
+Complete vertical **9:16 (`720×1280`)** end-to-end production test using **`deepbeepmeep/WanGP`** (`Wan 2.2` + `LTX-2.5` on free Google Colab T4 GPU) and **`AlibabaCloud-Official/HappyWan`** fallback:
+
+- **Model Evaluation:** [`test-run/model-recommendation.md`](test-run/model-recommendation.md)
+- **Shot List & Prompt Pack (14 shots, 29 lines):** [`test-run/shot-list.md`](test-run/shot-list.md) · [`test-run/storyboard-and-prompts.json`](test-run/storyboard-and-prompts.json)
+- **9:16 Vertical Keyframes (8 stills):** [`test-run/run-test/frames/`](test-run/run-test/frames/)
+- **Playable 9:16 Proof-of-Concept Animatic MP4:** [`test-run/run-test/madam_snow_test_run.mp4`](test-run/run-test/madam_snow_test_run.mp4)
+- **1-Click Free Colab GPU Renderer:** [`test-run/run-test/colab_free_gpu_video_render.ipynb`](test-run/run-test/colab_free_gpu_video_render.ipynb)
+
+---
+
 ## Honest Cost-Model Guide
 
 Many repos labeled *"free open-source alternative"* are actually open-source UIs that still require paid API keys. Every repository in this vault is explicitly tagged so you never waste time setting up a hidden paywall:
